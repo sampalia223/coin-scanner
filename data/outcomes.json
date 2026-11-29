@@ -1,5 +1,32 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ONDOUSDT.6",
+   "ticker": "ONDOUSDT",
+   "tier": "IMMINENT",
+   "score": 76.6,
+   "lean": "Crowded SHORTS - upside squeeze risk",
+   "added": "2026-11-29T02:56:00+00:00",
+   "t0": "2026-11-29T02:00:00+00:00",
+   "p0": 0.2897,
+   "typ4": 0.024865998730369005,
+   "p90_12": 0.07316404726223034,
+   "done": {}
+  },
+  {
+   "symbol": "TIAUSDT.6",
+   "ticker": "TIAUSDT",
+   "tier": "IMMINENT",
+   "score": 59.0,
+   "lean": "Flow buy-led (unconfirmed)",
+   "added": "2026-11-29T02:56:00+00:00",
+   "t0": "2026-11-29T02:00:00+00:00",
+   "p0": 0.3271,
+   "typ4": 0.028563612936221075,
+   "p90_12": 0.07542384773019334,
+   "done": {}
+  }
+ ],
  "finished": [
   {
    "symbol": "XLMUSDT.6",
