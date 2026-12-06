@@ -1,5 +1,19 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "DASHUSDT.6",
+   "ticker": "DASHUSDT",
+   "tier": "BUILDING",
+   "score": 48.5,
+   "lean": "Crowded SHORTS - upside squeeze risk",
+   "added": "2026-12-06T20:19:00+00:00",
+   "t0": "2026-12-06T20:00:00+00:00",
+   "p0": 29.46,
+   "typ4": 0.024103859359890463,
+   "p90_12": 0.08413566828721963,
+   "done": {}
+  }
+ ],
  "finished": [
   {
    "symbol": "XLMUSDT.6",
