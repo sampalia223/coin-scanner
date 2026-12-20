@@ -109,6 +109,19 @@
      "close": 0.0016173378618793421
     }
    }
+  },
+  {
+   "symbol": "AAVEUSDT.6",
+   "ticker": "AAVEUSDT",
+   "tier": "BUILDING",
+   "score": 48.7,
+   "lean": "Flow buy-led (unconfirmed)",
+   "added": "2026-12-20T16:02:00+00:00",
+   "t0": "2026-12-20T16:00:00+00:00",
+   "p0": 94.56,
+   "typ4": 0.02314112818058691,
+   "p90_12": 0.08147847062828836,
+   "done": {}
   }
  ],
  "finished": [
