@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T21:50:19.796161+00:00",
+ "generated": "2026-12-22T00:55:38.489636+00:00",
  "full_generated": "2026-12-20T21:50:19.796161+00:00",
- "mode": "full",
+ "mode": "quick",
  "exchange_code": "6",
  "btc_symbol": "BTCUSDT.6",
  "excluded": [
@@ -81,7 +81,7 @@
    "denom": "BASE_ASSET",
    "ticker": "SOLUSDT",
    "has_ls": true,
-   "oi_usd": 363662017.55300003,
+   "oi_usd": 307257461.225,
    "mexc": null,
    "spot": "SOLUSD.A"
   },
@@ -91,7 +91,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ANTUSDT",
    "has_ls": true,
-   "oi_usd": 224948417.568,
+   "oi_usd": 201957505.1346,
    "mexc": null,
    "spot": "ANTUSD.P"
   },
@@ -101,7 +101,7 @@
    "denom": "BASE_ASSET",
    "ticker": "HYPEUSDT",
    "has_ls": true,
-   "oi_usd": 199512093.93012002,
+   "oi_usd": 197813932.83392,
    "mexc": null,
    "spot": "HYPEUSD.A"
   },
@@ -111,7 +111,7 @@
    "denom": "BASE_ASSET",
    "ticker": "XRPUSDT",
    "has_ls": true,
-   "oi_usd": 141615940.72096002,
+   "oi_usd": 129248705.18040001,
    "mexc": null,
    "spot": "XRPUSD.A"
   },
@@ -121,7 +121,7 @@
    "denom": "BASE_ASSET",
    "ticker": "BNBUSDT",
    "has_ls": true,
-   "oi_usd": 87367222.6736,
+   "oi_usd": 86887128.26080002,
    "mexc": null,
    "spot": "BNBUSD.A"
   },
@@ -131,7 +131,7 @@
    "denom": "BASE_ASSET",
    "ticker": "NEARUSDT",
    "has_ls": true,
-   "oi_usd": 70680524.52000001,
+   "oi_usd": 67228732.4904,
    "mexc": null,
    "spot": "NEARUSD.A"
   },
@@ -141,7 +141,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ZECUSDT",
    "has_ls": true,
-   "oi_usd": 67812553.2421,
+   "oi_usd": 63538914.634799995,
    "mexc": null,
    "spot": "ZECUSD.A"
   },
@@ -151,7 +151,7 @@
    "denom": "BASE_ASSET",
    "ticker": "DOGEUSDT",
    "has_ls": true,
-   "oi_usd": 56108781.63828,
+   "oi_usd": 55048947.612799995,
    "mexc": null,
    "spot": "DOGEUSD.A"
   },
@@ -161,7 +161,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ENAUSDT",
    "has_ls": true,
-   "oi_usd": 51512420.79914,
+   "oi_usd": 49969968.960599996,
    "mexc": null,
    "spot": "ENAUSD.A"
   },
@@ -171,7 +171,7 @@
    "denom": "BASE_ASSET",
    "ticker": "TRXUSDT",
    "has_ls": true,
-   "oi_usd": 50301571.1782,
+   "oi_usd": 49655736.045,
    "mexc": null,
    "spot": "TRXUSD.A"
   },
@@ -181,7 +181,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LTCUSDT",
    "has_ls": true,
-   "oi_usd": 45433947.515999995,
+   "oi_usd": 44734117.769999996,
    "mexc": null,
    "spot": "LTCUSD.A"
   },
@@ -191,7 +191,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LINKUSDT",
    "has_ls": true,
-   "oi_usd": 42053063.335599996,
+   "oi_usd": 40997847.552,
    "mexc": null,
    "spot": "LINKUSDT.A"
   },
@@ -201,7 +201,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ADAUSDT",
    "has_ls": true,
-   "oi_usd": 41853684.036800005,
+   "oi_usd": 40090904.971,
    "mexc": null,
    "spot": "ADAUSD.A"
   },
@@ -211,7 +211,7 @@
    "denom": "BASE_ASSET",
    "ticker": "SUIUSDT",
    "has_ls": true,
-   "oi_usd": 39296574.91599999,
+   "oi_usd": 37023457.888,
    "mexc": null,
    "spot": "SUIUSD.A"
   },
@@ -221,29 +221,9 @@
    "denom": "BASE_ASSET",
    "ticker": "1000PEPEUSDT",
    "has_ls": true,
-   "oi_usd": 38844026.549399994,
+   "oi_usd": 35264124.0656,
    "mexc": null,
    "spot": null
-  },
-  {
-   "symbol": "AAVEUSDT.6",
-   "base": "AAVE",
-   "denom": "BASE_ASSET",
-   "ticker": "AAVEUSDT",
-   "has_ls": true,
-   "oi_usd": 35461770.17699999,
-   "mexc": null,
-   "spot": "AAVEUSD.A"
-  },
-  {
-   "symbol": "AVAXUSDT.6",
-   "base": "AVAX",
-   "denom": "BASE_ASSET",
-   "ticker": "AVAXUSDT",
-   "has_ls": true,
-   "oi_usd": 34897098.49600001,
-   "mexc": null,
-   "spot": "AVAXUSD.A"
   },
   {
    "symbol": "WLDUSDT.6",
@@ -251,9 +231,29 @@
    "denom": "BASE_ASSET",
    "ticker": "WLDUSDT",
    "has_ls": true,
-   "oi_usd": 33738865.152160004,
+   "oi_usd": 32948757.0572,
    "mexc": null,
    "spot": "WLDUSD.A"
+  },
+  {
+   "symbol": "AVAXUSDT.6",
+   "base": "AVAX",
+   "denom": "BASE_ASSET",
+   "ticker": "AVAXUSDT",
+   "has_ls": true,
+   "oi_usd": 29240330.7808,
+   "mexc": null,
+   "spot": "AVAXUSD.A"
+  },
+  {
+   "symbol": "AAVEUSDT.6",
+   "base": "AAVE",
+   "denom": "BASE_ASSET",
+   "ticker": "AAVEUSDT",
+   "has_ls": true,
+   "oi_usd": 28813275.3385,
+   "mexc": null,
+   "spot": "AAVEUSD.A"
   },
   {
    "symbol": "VVVUSDT.6",
@@ -261,19 +261,9 @@
    "denom": "BASE_ASSET",
    "ticker": "VVVUSDT",
    "has_ls": true,
-   "oi_usd": 30375393.0058,
+   "oi_usd": 28223049.4299,
    "mexc": null,
    "spot": "sVVVUSDT.6"
-  },
-  {
-   "symbol": "UNIUSDT.6",
-   "base": "UNI",
-   "denom": "BASE_ASSET",
-   "ticker": "UNIUSDT",
-   "has_ls": true,
-   "oi_usd": 30070569.9224,
-   "mexc": null,
-   "spot": "UNIUSD.A"
   },
   {
    "symbol": "TAOUSDT.6",
@@ -281,9 +271,19 @@
    "denom": "BASE_ASSET",
    "ticker": "TAOUSDT",
    "has_ls": true,
-   "oi_usd": 28678997.583059996,
+   "oi_usd": 27745981.04628,
    "mexc": null,
    "spot": "TAOUSD.A"
+  },
+  {
+   "symbol": "UNIUSDT.6",
+   "base": "UNI",
+   "denom": "BASE_ASSET",
+   "ticker": "UNIUSDT",
+   "has_ls": true,
+   "oi_usd": 26674793.552000005,
+   "mexc": null,
+   "spot": "UNIUSD.A"
   },
   {
    "symbol": "STRKUSDT.6",
@@ -291,7 +291,7 @@
    "denom": "BASE_ASSET",
    "ticker": "STRKUSDT",
    "has_ls": true,
-   "oi_usd": 28148916.479683995,
+   "oi_usd": 25791839.91624,
    "mexc": null,
    "spot": "STRKUSD.A"
   },
@@ -301,7 +301,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ASTERUSDT",
    "has_ls": true,
-   "oi_usd": 24401940.84,
+   "oi_usd": 24237675.324,
    "mexc": null,
    "spot": "ASTERUSD.A"
   },
@@ -311,7 +311,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ONDOUSDT",
    "has_ls": true,
-   "oi_usd": 22379211.7612,
+   "oi_usd": 24116657.723100003,
    "mexc": null,
    "spot": "ONDOUSD.A"
   },
@@ -321,7 +321,7 @@
    "denom": "BASE_ASSET",
    "ticker": "PUMPFUNUSDT",
    "has_ls": true,
-   "oi_usd": 21412485.0368,
+   "oi_usd": 19594299.5834,
    "mexc": null,
    "spot": "PUMPUSD.A"
   },
@@ -331,19 +331,9 @@
    "denom": "BASE_ASSET",
    "ticker": "PIEVERSEUSDT",
    "has_ls": true,
-   "oi_usd": 19310288.8644,
+   "oi_usd": 18881203.4204,
    "mexc": null,
    "spot": "sPIEVERSEUSDT.6"
-  },
-  {
-   "symbol": "XMRUSDT.6",
-   "base": "XMR",
-   "denom": "BASE_ASSET",
-   "ticker": "XMRUSDT",
-   "has_ls": true,
-   "oi_usd": 18640173.5676,
-   "mexc": null,
-   "spot": "XMRUSDT.K"
   },
   {
    "symbol": "BCHUSDT.6",
@@ -351,19 +341,9 @@
    "denom": "BASE_ASSET",
    "ticker": "BCHUSDT",
    "has_ls": true,
-   "oi_usd": 18542984.418,
+   "oi_usd": 18512977.9544,
    "mexc": null,
    "spot": "BCHUSD.A"
-  },
-  {
-   "symbol": "XLMUSDT.6",
-   "base": "XLM",
-   "denom": "BASE_ASSET",
-   "ticker": "XLMUSDT",
-   "has_ls": true,
-   "oi_usd": 18250865.5992,
-   "mexc": null,
-   "spot": "XLMUSD.A"
   },
   {
    "symbol": "LITUSDT.6",
@@ -371,7 +351,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LITUSDT",
    "has_ls": true,
-   "oi_usd": 17777013.91785,
+   "oi_usd": 17768098.98136,
    "mexc": null,
    "spot": "sLITUSDT.6"
   },
@@ -381,9 +361,39 @@
    "denom": "BASE_ASSET",
    "ticker": "TRUMPUSDT",
    "has_ls": true,
-   "oi_usd": 16081828.4304,
+   "oi_usd": 16563726.010400001,
    "mexc": null,
    "spot": "TRUMPUSD.A"
+  },
+  {
+   "symbol": "XLMUSDT.6",
+   "base": "XLM",
+   "denom": "BASE_ASSET",
+   "ticker": "XLMUSDT",
+   "has_ls": true,
+   "oi_usd": 16406731.887,
+   "mexc": null,
+   "spot": "XLMUSD.A"
+  },
+  {
+   "symbol": "XMRUSDT.6",
+   "base": "XMR",
+   "denom": "BASE_ASSET",
+   "ticker": "XMRUSDT",
+   "has_ls": true,
+   "oi_usd": 16376032.924999999,
+   "mexc": null,
+   "spot": "XMRUSDT.K"
+  },
+  {
+   "symbol": "HBARUSDT.6",
+   "base": "HBAR",
+   "denom": "BASE_ASSET",
+   "ticker": "HBARUSDT",
+   "has_ls": true,
+   "oi_usd": 12783150.204000002,
+   "mexc": null,
+   "spot": "HBARUSD.A"
   },
   {
    "symbol": "ALGOUSDT.6",
@@ -391,29 +401,9 @@
    "denom": "BASE_ASSET",
    "ticker": "ALGOUSDT",
    "has_ls": true,
-   "oi_usd": 14568618.833616,
+   "oi_usd": 12647026.298158,
    "mexc": null,
    "spot": "ALGOUSD.A"
-  },
-  {
-   "symbol": "INITUSDT.6",
-   "base": "INIT",
-   "denom": "BASE_ASSET",
-   "ticker": "INITUSDT",
-   "has_ls": true,
-   "oi_usd": 14446589.1172,
-   "mexc": null,
-   "spot": "INITUSD.A"
-  },
-  {
-   "symbol": "FIGHTUSDT.6",
-   "base": "FIGHT",
-   "denom": "BASE_ASSET",
-   "ticker": "FIGHTUSDT",
-   "has_ls": true,
-   "oi_usd": 14198202.28404,
-   "mexc": null,
-   "spot": "sFIGHTUSDT.6"
   },
   {
    "symbol": "MNTUSDT.6",
@@ -421,19 +411,9 @@
    "denom": "BASE_ASSET",
    "ticker": "MNTUSDT",
    "has_ls": true,
-   "oi_usd": 13927707.0702,
+   "oi_usd": 12512226.64476,
    "mexc": null,
    "spot": "sMNTUSDT.6"
-  },
-  {
-   "symbol": "GRAMUSDT.6",
-   "base": "GRAM",
-   "denom": "BASE_ASSET",
-   "ticker": "GRAMUSDT",
-   "has_ls": true,
-   "oi_usd": 13522399.9344,
-   "mexc": null,
-   "spot": "GRAMUSD.A"
   },
   {
    "symbol": "GRASSUSDT.6",
@@ -441,7 +421,7 @@
    "denom": "BASE_ASSET",
    "ticker": "GRASSUSDT",
    "has_ls": true,
-   "oi_usd": 13207705.195600001,
+   "oi_usd": 12224031.531000001,
    "mexc": null,
    "spot": "sGRASSUSDT.6"
   },
@@ -451,29 +431,19 @@
    "denom": "BASE_ASSET",
    "ticker": "XPLUSDT",
    "has_ls": true,
-   "oi_usd": 13039484.985100001,
+   "oi_usd": 11836109.166,
    "mexc": null,
    "spot": "XPLUSD.A"
   },
   {
-   "symbol": "HBARUSDT.6",
-   "base": "HBAR",
+   "symbol": "GRAMUSDT.6",
+   "base": "GRAM",
    "denom": "BASE_ASSET",
-   "ticker": "HBARUSDT",
+   "ticker": "GRAMUSDT",
    "has_ls": true,
-   "oi_usd": 13038486.222,
+   "oi_usd": 11818185.02,
    "mexc": null,
-   "spot": "HBARUSD.A"
-  },
-  {
-   "symbol": "ARBUSDT.6",
-   "base": "ARB",
-   "denom": "BASE_ASSET",
-   "ticker": "ARBUSDT",
-   "has_ls": true,
-   "oi_usd": 12729179.587464,
-   "mexc": null,
-   "spot": "ARB_USD.A"
+   "spot": "GRAMUSD.A"
   },
   {
    "symbol": "ZROUSDT.6",
@@ -481,7 +451,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ZROUSDT",
    "has_ls": true,
-   "oi_usd": 12689221.06296,
+   "oi_usd": 11779559.54912,
    "mexc": null,
    "spot": "ZROUSD.A"
   },
@@ -491,19 +461,29 @@
    "denom": "BASE_ASSET",
    "ticker": "DOTUSDT",
    "has_ls": true,
-   "oi_usd": 11653276.7274,
+   "oi_usd": 11445750.94416,
    "mexc": null,
    "spot": "DOTUSD.A"
   },
   {
-   "symbol": "INJUSDT.6",
-   "base": "INJ",
+   "symbol": "ARBUSDT.6",
+   "base": "ARB",
    "denom": "BASE_ASSET",
-   "ticker": "INJUSDT",
+   "ticker": "ARBUSDT",
    "has_ls": true,
-   "oi_usd": 10216009.68,
+   "oi_usd": 11111185.028384,
    "mexc": null,
-   "spot": "INJUSD.A"
+   "spot": "ARB_USD.A"
+  },
+  {
+   "symbol": "FIGHTUSDT.6",
+   "base": "FIGHT",
+   "denom": "BASE_ASSET",
+   "ticker": "FIGHTUSDT",
+   "has_ls": true,
+   "oi_usd": 10774899.46248,
+   "mexc": null,
+   "spot": "sFIGHTUSDT.6"
   },
   {
    "symbol": "CCUSDT.6",
@@ -511,9 +491,19 @@
    "denom": "BASE_ASSET",
    "ticker": "CCUSDT",
    "has_ls": true,
-   "oi_usd": 10061110.48602,
+   "oi_usd": 10725516.48888,
    "mexc": null,
    "spot": "sCCUSDT.6"
+  },
+  {
+   "symbol": "INJUSDT.6",
+   "base": "INJ",
+   "denom": "BASE_ASSET",
+   "ticker": "INJUSDT",
+   "has_ls": true,
+   "oi_usd": 10603395.690799998,
+   "mexc": null,
+   "spot": "INJUSD.A"
   },
   {
    "symbol": "AEROUSDT.6",
@@ -521,19 +511,9 @@
    "denom": "BASE_ASSET",
    "ticker": "AEROUSDT",
    "has_ls": true,
-   "oi_usd": 10048343.7016,
+   "oi_usd": 9577702.673,
    "mexc": null,
    "spot": "AEROUSD.A"
-  },
-  {
-   "symbol": "PONSUSDT.6",
-   "base": "PONS",
-   "denom": "BASE_ASSET",
-   "ticker": "PONSUSDT",
-   "has_ls": true,
-   "oi_usd": 9655277.272,
-   "mexc": null,
-   "spot": "sPONSUSDT.6"
   },
   {
    "symbol": "APTUSDT.6",
@@ -541,49 +521,19 @@
    "denom": "BASE_ASSET",
    "ticker": "APTUSDT",
    "has_ls": true,
-   "oi_usd": 9475272.262112001,
+   "oi_usd": 9363521.404424,
    "mexc": null,
    "spot": "APTUSD.A"
   },
   {
-   "symbol": "USELESSUSDT.6",
-   "base": "USELESS",
+   "symbol": "PONSUSDT.6",
+   "base": "PONS",
    "denom": "BASE_ASSET",
-   "ticker": "USELESSUSDT",
+   "ticker": "PONSUSDT",
    "has_ls": true,
-   "oi_usd": 9060656.387200002,
+   "oi_usd": 8711602.932,
    "mexc": null,
-   "spot": "USELESSUSD.C"
-  },
-  {
-   "symbol": "ICNTUSDT.6",
-   "base": "ICNT",
-   "denom": "BASE_ASSET",
-   "ticker": "ICNTUSDT",
-   "has_ls": true,
-   "oi_usd": 8912107.393199999,
-   "mexc": null,
-   "spot": "sICNTUSDT.6"
-  },
-  {
-   "symbol": "ETHFIUSDT.6",
-   "base": "ETHFI",
-   "denom": "BASE_ASSET",
-   "ticker": "ETHFIUSDT",
-   "has_ls": true,
-   "oi_usd": 8622415.171799999,
-   "mexc": null,
-   "spot": "ETHFIUSD.A"
-  },
-  {
-   "symbol": "SKYAI1USDT.6",
-   "base": "SKYAI",
-   "denom": "BASE_ASSET",
-   "ticker": "SKYAI1USDT",
-   "has_ls": true,
-   "oi_usd": 8327483.668,
-   "mexc": null,
-   "spot": "SKYAIUSD.P"
+   "spot": "sPONSUSDT.6"
   },
   {
    "symbol": "CAPUSDT.6",
@@ -591,89 +541,19 @@
    "denom": "BASE_ASSET",
    "ticker": "CAPUSDT",
    "has_ls": true,
-   "oi_usd": 8124050.994,
+   "oi_usd": 8434861.76,
    "mexc": null,
    "spot": "sCAPUSDT.6"
   },
   {
-   "symbol": "LDOUSDT.6",
-   "base": "LDO",
+   "symbol": "ETHFIUSDT.6",
+   "base": "ETHFI",
    "denom": "BASE_ASSET",
-   "ticker": "LDOUSDT",
+   "ticker": "ETHFIUSDT",
    "has_ls": true,
-   "oi_usd": 8114958.8324,
+   "oi_usd": 8058857.72604,
    "mexc": null,
-   "spot": "LDOUSD.A"
-  },
-  {
-   "symbol": "QNTUSDT.6",
-   "base": "QNT",
-   "denom": "BASE_ASSET",
-   "ticker": "QNTUSDT",
-   "has_ls": true,
-   "oi_usd": 8064461.741199999,
-   "mexc": null,
-   "spot": "QNTUSD.A"
-  },
-  {
-   "symbol": "PENGUUSDT.6",
-   "base": "PENGU",
-   "denom": "BASE_ASSET",
-   "ticker": "PENGUUSDT",
-   "has_ls": true,
-   "oi_usd": 7828691.847,
-   "mexc": null,
-   "spot": "PENGUUSD.A"
-  },
-  {
-   "symbol": "BTWUSDT.6",
-   "base": "BTW",
-   "denom": "BASE_ASSET",
-   "ticker": "BTWUSDT",
-   "has_ls": true,
-   "oi_usd": 7732018.496,
-   "mexc": null,
-   "spot": "BTWUSD.P"
-  },
-  {
-   "symbol": "POLUSDT.6",
-   "base": "POL",
-   "denom": "BASE_ASSET",
-   "ticker": "POLUSDT",
-   "has_ls": true,
-   "oi_usd": 7482369.220079999,
-   "mexc": null,
-   "spot": "POLUSD.A"
-  },
-  {
-   "symbol": "WLFIUSDT.6",
-   "base": "WLFI",
-   "denom": "BASE_ASSET",
-   "ticker": "WLFIUSDT",
-   "has_ls": true,
-   "oi_usd": 7412204.16456,
-   "mexc": null,
-   "spot": "WLFIUSD.A"
-  },
-  {
-   "symbol": "ICPUSDT.6",
-   "base": "ICP",
-   "denom": "BASE_ASSET",
-   "ticker": "ICPUSDT",
-   "has_ls": true,
-   "oi_usd": 7056077.738399999,
-   "mexc": null,
-   "spot": "ICPUSD.A"
-  },
-  {
-   "symbol": "ATOMUSDT.6",
-   "base": "ATOM",
-   "denom": "BASE_ASSET",
-   "ticker": "ATOMUSDT",
-   "has_ls": true,
-   "oi_usd": 7044393.824999999,
-   "mexc": null,
-   "spot": "ATOMUSD.A"
+   "spot": "ETHFIUSD.A"
   },
   {
    "symbol": "SOXSUSDT.6",
@@ -681,9 +561,69 @@
    "denom": "BASE_ASSET",
    "ticker": "SOXSUSDT",
    "has_ls": true,
-   "oi_usd": 6996997.868200001,
+   "oi_usd": 8002586.516399999,
    "mexc": null,
    "spot": "SOXSUSD.P"
+  },
+  {
+   "symbol": "ICNTUSDT.6",
+   "base": "ICNT",
+   "denom": "BASE_ASSET",
+   "ticker": "ICNTUSDT",
+   "has_ls": true,
+   "oi_usd": 7838561.3256,
+   "mexc": null,
+   "spot": "sICNTUSDT.6"
+  },
+  {
+   "symbol": "USELESSUSDT.6",
+   "base": "USELESS",
+   "denom": "BASE_ASSET",
+   "ticker": "USELESSUSDT",
+   "has_ls": true,
+   "oi_usd": 7656292.87424,
+   "mexc": null,
+   "spot": "USELESSUSD.C"
+  },
+  {
+   "symbol": "PENGUUSDT.6",
+   "base": "PENGU",
+   "denom": "BASE_ASSET",
+   "ticker": "PENGUUSDT",
+   "has_ls": true,
+   "oi_usd": 7614381.760199999,
+   "mexc": null,
+   "spot": "PENGUUSD.A"
+  },
+  {
+   "symbol": "QNTUSDT.6",
+   "base": "QNT",
+   "denom": "BASE_ASSET",
+   "ticker": "QNTUSDT",
+   "has_ls": true,
+   "oi_usd": 7511058.172800001,
+   "mexc": null,
+   "spot": "QNTUSD.A"
+  },
+  {
+   "symbol": "LDOUSDT.6",
+   "base": "LDO",
+   "denom": "BASE_ASSET",
+   "ticker": "LDOUSDT",
+   "has_ls": true,
+   "oi_usd": 7447839.05902,
+   "mexc": null,
+   "spot": "LDOUSD.A"
+  },
+  {
+   "symbol": "POLUSDT.6",
+   "base": "POL",
+   "denom": "BASE_ASSET",
+   "ticker": "POLUSDT",
+   "has_ls": true,
+   "oi_usd": 7139118.3136,
+   "mexc": null,
+   "spot": "POLUSD.A"
   },
   {
    "symbol": "FILUSDT.6",
@@ -691,19 +631,29 @@
    "denom": "BASE_ASSET",
    "ticker": "FILUSDT",
    "has_ls": true,
-   "oi_usd": 6989763.21736,
+   "oi_usd": 6997036.5163199995,
    "mexc": null,
    "spot": "FILUSD.A"
   },
   {
-   "symbol": "FARTCOINUSDT.6",
-   "base": "FARTCOIN",
+   "symbol": "ATOMUSDT.6",
+   "base": "ATOM",
    "denom": "BASE_ASSET",
-   "ticker": "FARTCOINUSDT",
+   "ticker": "ATOMUSDT",
    "has_ls": true,
-   "oi_usd": 6965060.66178,
+   "oi_usd": 6839168.0204,
    "mexc": null,
-   "spot": "FARTCOINUSD.C"
+   "spot": "ATOMUSD.A"
+  },
+  {
+   "symbol": "ICPUSDT.6",
+   "base": "ICP",
+   "denom": "BASE_ASSET",
+   "ticker": "ICPUSDT",
+   "has_ls": true,
+   "oi_usd": 6819369.539400001,
+   "mexc": null,
+   "spot": "ICPUSD.A"
   },
   {
    "symbol": "ARXUSDT.6",
@@ -711,19 +661,29 @@
    "denom": "BASE_ASSET",
    "ticker": "ARXUSDT",
    "has_ls": true,
-   "oi_usd": 6923238.604800001,
+   "oi_usd": 6773589.983999999,
    "mexc": null,
    "spot": "sARXUSDT.6"
   },
   {
-   "symbol": "WIFUSDT.6",
-   "base": "WIF",
+   "symbol": "WLFIUSDT.6",
+   "base": "WLFI",
    "denom": "BASE_ASSET",
-   "ticker": "WIFUSDT",
+   "ticker": "WLFIUSDT",
    "has_ls": true,
-   "oi_usd": 6721047.913199999,
+   "oi_usd": 6768508.92838,
    "mexc": null,
-   "spot": "WIFUSD.A"
+   "spot": "WLFIUSD.A"
+  },
+  {
+   "symbol": "FARTCOINUSDT.6",
+   "base": "FARTCOIN",
+   "denom": "BASE_ASSET",
+   "ticker": "FARTCOINUSDT",
+   "has_ls": true,
+   "oi_usd": 6719660.09486,
+   "mexc": null,
+   "spot": "FARTCOINUSD.C"
   },
   {
    "symbol": "FFUSDT.6",
@@ -731,19 +691,29 @@
    "denom": "BASE_ASSET",
    "ticker": "FFUSDT",
    "has_ls": true,
-   "oi_usd": 6640282.875840001,
+   "oi_usd": 6335517.1656,
    "mexc": null,
    "spot": "FFUSD.A"
   },
   {
-   "symbol": "ETCUSDT.6",
-   "base": "ETC",
+   "symbol": "BTWUSDT.6",
+   "base": "BTW",
    "denom": "BASE_ASSET",
-   "ticker": "ETCUSDT",
+   "ticker": "BTWUSDT",
    "has_ls": true,
-   "oi_usd": 6627278.3948,
+   "oi_usd": 6296906.424,
    "mexc": null,
-   "spot": "ETCUSD.A"
+   "spot": "BTWUSD.P"
+  },
+  {
+   "symbol": "WIFUSDT.6",
+   "base": "WIF",
+   "denom": "BASE_ASSET",
+   "ticker": "WIFUSDT",
+   "has_ls": true,
+   "oi_usd": 6259551.7352,
+   "mexc": null,
+   "spot": "WIFUSD.A"
   },
   {
    "symbol": "METAUSDT.6",
@@ -751,19 +721,9 @@
    "denom": "BASE_ASSET",
    "ticker": "METAUSDT",
    "has_ls": true,
-   "oi_usd": 6528036.003999999,
+   "oi_usd": 6257333.257999999,
    "mexc": null,
    "spot": "METAUSD.P"
-  },
-  {
-   "symbol": "CRVUSDT.6",
-   "base": "CRV",
-   "denom": "BASE_ASSET",
-   "ticker": "CRVUSDT",
-   "has_ls": true,
-   "oi_usd": 6277728.26304,
-   "mexc": null,
-   "spot": "CRVUSD.A"
   },
   {
    "symbol": "OPUSDT.6",
@@ -771,49 +731,39 @@
    "denom": "BASE_ASSET",
    "ticker": "OPUSDT",
    "has_ls": true,
-   "oi_usd": 6042562.23017,
+   "oi_usd": 6206602.647288,
    "mexc": null,
    "spot": "OPUSD.A"
   },
   {
-   "symbol": "MORPHOUSDT.6",
-   "base": "MORPHO",
+   "symbol": "CRVUSDT.6",
+   "base": "CRV",
    "denom": "BASE_ASSET",
-   "ticker": "MORPHOUSDT",
+   "ticker": "CRVUSDT",
    "has_ls": true,
-   "oi_usd": 5547687.527199999,
+   "oi_usd": 6003631.76684,
    "mexc": null,
-   "spot": "MORPHOUSD.A"
+   "spot": "CRVUSD.A"
   },
   {
-   "symbol": "SPXUSDT.6",
-   "base": "SPX",
+   "symbol": "INITUSDT.6",
+   "base": "INIT",
    "denom": "BASE_ASSET",
-   "ticker": "SPXUSDT",
+   "ticker": "INITUSDT",
    "has_ls": true,
-   "oi_usd": 5447753.633599999,
+   "oi_usd": 5853218.30658,
    "mexc": null,
-   "spot": "sSPXUSDT.6"
+   "spot": "INITUSD.A"
   },
   {
-   "symbol": "TIAUSDT.6",
-   "base": "TIA",
+   "symbol": "ETCUSDT.6",
+   "base": "ETC",
    "denom": "BASE_ASSET",
-   "ticker": "TIAUSDT",
+   "ticker": "ETCUSDT",
    "has_ls": true,
-   "oi_usd": 5345481.46086,
+   "oi_usd": 5708214.319200001,
    "mexc": null,
-   "spot": "TIAUSD.A"
-  },
-  {
-   "symbol": "EGLDUSDT.6",
-   "base": "EGLD",
-   "denom": "BASE_ASSET",
-   "ticker": "EGLDUSDT",
-   "has_ls": true,
-   "oi_usd": 5197038.74682,
-   "mexc": null,
-   "spot": "EGLDUSD.A"
+   "spot": "ETCUSD.A"
   },
   {
    "symbol": "TQQQUSDT.6",
@@ -821,9 +771,29 @@
    "denom": "BASE_ASSET",
    "ticker": "TQQQUSDT",
    "has_ls": true,
-   "oi_usd": 5177937.654,
+   "oi_usd": 5548048.384800001,
    "mexc": null,
    "spot": "TQQQUSD.P"
+  },
+  {
+   "symbol": "SPXUSDT.6",
+   "base": "SPX",
+   "denom": "BASE_ASSET",
+   "ticker": "SPXUSDT",
+   "has_ls": true,
+   "oi_usd": 5359250.5152,
+   "mexc": null,
+   "spot": "sSPXUSDT.6"
+  },
+  {
+   "symbol": "MORPHOUSDT.6",
+   "base": "MORPHO",
+   "denom": "BASE_ASSET",
+   "ticker": "MORPHOUSDT",
+   "has_ls": true,
+   "oi_usd": 5220239.7566,
+   "mexc": null,
+   "spot": "MORPHOUSD.A"
   },
   {
    "symbol": "JUPUSDT.6",
@@ -831,19 +801,29 @@
    "denom": "BASE_ASSET",
    "ticker": "JUPUSDT",
    "has_ls": true,
-   "oi_usd": 5159320.824,
+   "oi_usd": 5115911.643,
    "mexc": null,
    "spot": "JUPUSD.A"
   },
   {
-   "symbol": "MONUSDT.6",
-   "base": "MON",
+   "symbol": "SQQQUSDT.6",
+   "base": "SQQQ",
    "denom": "BASE_ASSET",
-   "ticker": "MONUSDT",
+   "ticker": "SQQQUSDT",
    "has_ls": true,
-   "oi_usd": 4837091.904,
+   "oi_usd": 4849276.1282,
    "mexc": null,
-   "spot": "MONUSD.A"
+   "spot": null
+  },
+  {
+   "symbol": "TIAUSDT.6",
+   "base": "TIA",
+   "denom": "BASE_ASSET",
+   "ticker": "TIAUSDT",
+   "has_ls": true,
+   "oi_usd": 4837439.55024,
+   "mexc": null,
+   "spot": "TIAUSD.A"
   },
   {
    "symbol": "PENDLEUSDT.6",
@@ -851,7 +831,7 @@
    "denom": "BASE_ASSET",
    "ticker": "PENDLEUSDT",
    "has_ls": true,
-   "oi_usd": 4823076.9594,
+   "oi_usd": 4711114.8002,
    "mexc": null,
    "spot": "PENDLEUSD.A"
   },
@@ -861,199 +841,9 @@
    "denom": "BASE_ASSET",
    "ticker": "PYTHUSDT",
    "has_ls": true,
-   "oi_usd": 4675472.27544,
+   "oi_usd": 4502827.64412,
    "mexc": null,
    "spot": "PYTHUSD.A"
-  },
-  {
-   "symbol": "POWERUSDT.6",
-   "base": "POWER",
-   "denom": "BASE_ASSET",
-   "ticker": "POWERUSDT",
-   "has_ls": true,
-   "oi_usd": 4609541.440160001,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "SEIUSDT.6",
-   "base": "SEI",
-   "denom": "BASE_ASSET",
-   "ticker": "SEIUSDT",
-   "has_ls": true,
-   "oi_usd": 4583539.06062,
-   "mexc": null,
-   "spot": "SEIUSD.A"
-  },
-  {
-   "symbol": "ARIAUSDT.6",
-   "base": "ARIA",
-   "denom": "BASE_ASSET",
-   "ticker": "ARIAUSDT",
-   "has_ls": true,
-   "oi_usd": 4563153.1239599995,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "VIRTUALUSDT.6",
-   "base": "VIRTUAL",
-   "denom": "BASE_ASSET",
-   "ticker": "VIRTUALUSDT",
-   "has_ls": true,
-   "oi_usd": 4411038.099599999,
-   "mexc": null,
-   "spot": "VIRTUALUSD.A"
-  },
-  {
-   "symbol": "SNXXUSDT.6",
-   "base": "SNXX",
-   "denom": "BASE_ASSET",
-   "ticker": "SNXXUSDT",
-   "has_ls": true,
-   "oi_usd": 4403095.780859999,
-   "mexc": null,
-   "spot": "SNXXUSD.P"
-  },
-  {
-   "symbol": "BMNRUSDT.6",
-   "base": "BMNR",
-   "denom": "BASE_ASSET",
-   "ticker": "BMNRUSDT",
-   "has_ls": true,
-   "oi_usd": 4380852.7464,
-   "mexc": null,
-   "spot": "BMNRUSD.P"
-  },
-  {
-   "symbol": "EIGENUSDT.6",
-   "base": "EIGEN",
-   "denom": "BASE_ASSET",
-   "ticker": "EIGENUSDT",
-   "has_ls": true,
-   "oi_usd": 4353729.639,
-   "mexc": null,
-   "spot": "EIGENUSD.A"
-  },
-  {
-   "symbol": "SKYUSDT.6",
-   "base": "SKY",
-   "denom": "BASE_ASSET",
-   "ticker": "SKYUSDT",
-   "has_ls": true,
-   "oi_usd": 4337953.783,
-   "mexc": null,
-   "spot": "SKYUSD.A"
-  },
-  {
-   "symbol": "OUSDT.6",
-   "base": "O",
-   "denom": "BASE_ASSET",
-   "ticker": "OUSDT",
-   "has_ls": true,
-   "oi_usd": 4212457.038,
-   "mexc": null,
-   "spot": "OUSD.C"
-  },
-  {
-   "symbol": "RIVERUSDT.6",
-   "base": "RIVER",
-   "denom": "BASE_ASSET",
-   "ticker": "RIVERUSDT",
-   "has_ls": true,
-   "oi_usd": 4188084.5278200004,
-   "mexc": null,
-   "spot": "RIVERUSD.K"
-  },
-  {
-   "symbol": "CASHCATUSDT.6",
-   "base": "CASHCAT",
-   "denom": "BASE_ASSET",
-   "ticker": "CASHCATUSDT",
-   "has_ls": true,
-   "oi_usd": 4153331.0728,
-   "mexc": null,
-   "spot": "CASHCATUSD.P"
-  },
-  {
-   "symbol": "ZEREBROUSDT.6",
-   "base": "ZEREBRO",
-   "denom": "BASE_ASSET",
-   "ticker": "ZEREBROUSDT",
-   "has_ls": true,
-   "oi_usd": 4060836.36608,
-   "mexc": null,
-   "spot": "sZEREBROUSDT.6"
-  },
-  {
-   "symbol": "EVAAUSDT.6",
-   "base": "EVAA",
-   "denom": "BASE_ASSET",
-   "ticker": "EVAAUSDT",
-   "has_ls": true,
-   "oi_usd": 4026615.9414,
-   "mexc": null,
-   "spot": "EVAAUSD.K"
-  },
-  {
-   "symbol": "BLESSUSDT.6",
-   "base": "BLESS",
-   "denom": "BASE_ASSET",
-   "ticker": "BLESSUSDT",
-   "has_ls": true,
-   "oi_usd": 3937834.6636,
-   "mexc": null,
-   "spot": "BLESSUSD.K"
-  },
-  {
-   "symbol": "MMTUSDT.6",
-   "base": "MMT",
-   "denom": "BASE_ASSET",
-   "ticker": "MMTUSDT",
-   "has_ls": true,
-   "oi_usd": 3895243.219,
-   "mexc": null,
-   "spot": "MMTUSD.A"
-  },
-  {
-   "symbol": "STXUSDT.6",
-   "base": "STX",
-   "denom": "BASE_ASSET",
-   "ticker": "STXUSDT",
-   "has_ls": true,
-   "oi_usd": 3883359.9009599998,
-   "mexc": null,
-   "spot": "STXUSD.A"
-  },
-  {
-   "symbol": "EDENUSDT.6",
-   "base": "EDEN",
-   "denom": "BASE_ASSET",
-   "ticker": "EDENUSDT",
-   "has_ls": true,
-   "oi_usd": 3773799.2347999997,
-   "mexc": null,
-   "spot": "EDENUSD.A"
-  },
-  {
-   "symbol": "BEAMUSDT.6",
-   "base": "BEAM",
-   "denom": "BASE_ASSET",
-   "ticker": "BEAMUSDT",
-   "has_ls": true,
-   "oi_usd": 3611360.9733599997,
-   "mexc": null,
-   "spot": "BEAMUSD.A"
-  },
-  {
-   "symbol": "ETHBTCUSDT.6",
-   "base": "ETHBTC",
-   "denom": "BASE_ASSET",
-   "ticker": "ETHBTCUSDT",
-   "has_ls": true,
-   "oi_usd": 3519498.1626000004,
-   "mexc": null,
-   "spot": null
   },
   {
    "symbol": "TRUSTUSDT.6",
@@ -1061,19 +851,229 @@
    "denom": "BASE_ASSET",
    "ticker": "TRUSTUSDT",
    "has_ls": true,
-   "oi_usd": 3514833.4625999997,
+   "oi_usd": 4493386.64136,
    "mexc": null,
    "spot": "TRUSTUSD.C"
   },
   {
-   "symbol": "VETUSDT.6",
-   "base": "VET",
+   "symbol": "ARIAUSDT.6",
+   "base": "ARIA",
    "denom": "BASE_ASSET",
-   "ticker": "VETUSDT",
+   "ticker": "ARIAUSDT",
    "has_ls": true,
-   "oi_usd": 3495586.4406720004,
+   "oi_usd": 4487518.99344,
    "mexc": null,
-   "spot": "VETUSD.A"
+   "spot": null
+  },
+  {
+   "symbol": "MONUSDT.6",
+   "base": "MON",
+   "denom": "BASE_ASSET",
+   "ticker": "MONUSDT",
+   "has_ls": true,
+   "oi_usd": 4396950.14444,
+   "mexc": null,
+   "spot": "MONUSD.A"
+  },
+  {
+   "symbol": "SEIUSDT.6",
+   "base": "SEI",
+   "denom": "BASE_ASSET",
+   "ticker": "SEIUSDT",
+   "has_ls": true,
+   "oi_usd": 4279998.4788,
+   "mexc": null,
+   "spot": "SEIUSD.A"
+  },
+  {
+   "symbol": "BMNRUSDT.6",
+   "base": "BMNR",
+   "denom": "BASE_ASSET",
+   "ticker": "BMNRUSDT",
+   "has_ls": true,
+   "oi_usd": 4201097.3004,
+   "mexc": null,
+   "spot": "BMNRUSD.P"
+  },
+  {
+   "symbol": "SKYUSDT.6",
+   "base": "SKY",
+   "denom": "BASE_ASSET",
+   "ticker": "SKYUSDT",
+   "has_ls": true,
+   "oi_usd": 4170026.8294,
+   "mexc": null,
+   "spot": "SKYUSD.A"
+  },
+  {
+   "symbol": "SNXXUSDT.6",
+   "base": "SNXX",
+   "denom": "BASE_ASSET",
+   "ticker": "SNXXUSDT",
+   "has_ls": true,
+   "oi_usd": 4133359.0031999997,
+   "mexc": null,
+   "spot": "SNXXUSD.P"
+  },
+  {
+   "symbol": "ZEREBROUSDT.6",
+   "base": "ZEREBRO",
+   "denom": "BASE_ASSET",
+   "ticker": "ZEREBROUSDT",
+   "has_ls": true,
+   "oi_usd": 4002296.77606,
+   "mexc": null,
+   "spot": "sZEREBROUSDT.6"
+  },
+  {
+   "symbol": "VIRTUALUSDT.6",
+   "base": "VIRTUAL",
+   "denom": "BASE_ASSET",
+   "ticker": "VIRTUALUSDT",
+   "has_ls": true,
+   "oi_usd": 3917414.9004,
+   "mexc": null,
+   "spot": "VIRTUALUSD.A"
+  },
+  {
+   "symbol": "POWERUSDT.6",
+   "base": "POWER",
+   "denom": "BASE_ASSET",
+   "ticker": "POWERUSDT",
+   "has_ls": true,
+   "oi_usd": 3834772.1835,
+   "mexc": null,
+   "spot": null
+  },
+  {
+   "symbol": "MMTUSDT.6",
+   "base": "MMT",
+   "denom": "BASE_ASSET",
+   "ticker": "MMTUSDT",
+   "has_ls": true,
+   "oi_usd": 3785281.028,
+   "mexc": null,
+   "spot": "MMTUSD.A"
+  },
+  {
+   "symbol": "EDGEUSDT.6",
+   "base": "EDGEX",
+   "denom": "BASE_ASSET",
+   "ticker": "EDGEUSDT",
+   "has_ls": true,
+   "oi_usd": 3775985.0016,
+   "mexc": null,
+   "spot": "sEDGEXUSDT.6"
+  },
+  {
+   "symbol": "EVAAUSDT.6",
+   "base": "EVAA",
+   "denom": "BASE_ASSET",
+   "ticker": "EVAAUSDT",
+   "has_ls": true,
+   "oi_usd": 3694051.3436799995,
+   "mexc": null,
+   "spot": "EVAAUSD.K"
+  },
+  {
+   "symbol": "BEAMUSDT.6",
+   "base": "BEAM",
+   "denom": "BASE_ASSET",
+   "ticker": "BEAMUSDT",
+   "has_ls": true,
+   "oi_usd": 3656619.67342,
+   "mexc": null,
+   "spot": "BEAMUSD.A"
+  },
+  {
+   "symbol": "OUSDT.6",
+   "base": "O",
+   "denom": "BASE_ASSET",
+   "ticker": "OUSDT",
+   "has_ls": true,
+   "oi_usd": 3655576.8044,
+   "mexc": null,
+   "spot": "OUSD.C"
+  },
+  {
+   "symbol": "EIGENUSDT.6",
+   "base": "EIGEN",
+   "denom": "BASE_ASSET",
+   "ticker": "EIGENUSDT",
+   "has_ls": true,
+   "oi_usd": 3598942.1368,
+   "mexc": null,
+   "spot": "EIGENUSD.A"
+  },
+  {
+   "symbol": "BLESSUSDT.6",
+   "base": "BLESS",
+   "denom": "BASE_ASSET",
+   "ticker": "BLESSUSDT",
+   "has_ls": true,
+   "oi_usd": 3584196.7232000004,
+   "mexc": null,
+   "spot": "BLESSUSD.K"
+  },
+  {
+   "symbol": "CASHCATUSDT.6",
+   "base": "CASHCAT",
+   "denom": "BASE_ASSET",
+   "ticker": "CASHCATUSDT",
+   "has_ls": true,
+   "oi_usd": 3569402.1708,
+   "mexc": null,
+   "spot": "CASHCATUSD.P"
+  },
+  {
+   "symbol": "EGLDUSDT.6",
+   "base": "EGLD",
+   "denom": "BASE_ASSET",
+   "ticker": "EGLDUSDT",
+   "has_ls": true,
+   "oi_usd": 3555179.5971199996,
+   "mexc": null,
+   "spot": "EGLDUSD.A"
+  },
+  {
+   "symbol": "STXUSDT.6",
+   "base": "STX",
+   "denom": "BASE_ASSET",
+   "ticker": "STXUSDT",
+   "has_ls": true,
+   "oi_usd": 3512463.15216,
+   "mexc": null,
+   "spot": "STXUSD.A"
+  },
+  {
+   "symbol": "ETHBTCUSDT.6",
+   "base": "ETHBTC",
+   "denom": "BASE_ASSET",
+   "ticker": "ETHBTCUSDT",
+   "has_ls": true,
+   "oi_usd": 3420527.5503999996,
+   "mexc": null,
+   "spot": null
+  },
+  {
+   "symbol": "MEGAUSDT.6",
+   "base": "MEGA",
+   "denom": "BASE_ASSET",
+   "ticker": "MEGAUSDT",
+   "has_ls": true,
+   "oi_usd": 3405497.19858,
+   "mexc": null,
+   "spot": "MEGAUSD.A"
+  },
+  {
+   "symbol": "TRBUSDT.6",
+   "base": "TRB",
+   "denom": "BASE_ASSET",
+   "ticker": "TRBUSDT",
+   "has_ls": true,
+   "oi_usd": 3400869.9960000003,
+   "mexc": null,
+   "spot": "TRBUSD.A"
   }
  ],
  "pool": [
@@ -1083,7 +1083,7 @@
    "denom": "BASE_ASSET",
    "ticker": "SOLUSDT",
    "has_ls": true,
-   "oi_usd": 363662017.55300003,
+   "oi_usd": 307257461.225,
    "mexc": null,
    "spot": "SOLUSD.A"
   },
@@ -1093,7 +1093,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ANTUSDT",
    "has_ls": true,
-   "oi_usd": 224948417.568,
+   "oi_usd": 201957505.1346,
    "mexc": null,
    "spot": "ANTUSD.P"
   },
@@ -1103,7 +1103,7 @@
    "denom": "BASE_ASSET",
    "ticker": "HYPEUSDT",
    "has_ls": true,
-   "oi_usd": 199512093.93012002,
+   "oi_usd": 197813932.83392,
    "mexc": null,
    "spot": "HYPEUSD.A"
   },
@@ -1113,7 +1113,7 @@
    "denom": "BASE_ASSET",
    "ticker": "XRPUSDT",
    "has_ls": true,
-   "oi_usd": 141615940.72096002,
+   "oi_usd": 129248705.18040001,
    "mexc": null,
    "spot": "XRPUSD.A"
   },
@@ -1123,7 +1123,7 @@
    "denom": "BASE_ASSET",
    "ticker": "BNBUSDT",
    "has_ls": true,
-   "oi_usd": 87367222.6736,
+   "oi_usd": 86887128.26080002,
    "mexc": null,
    "spot": "BNBUSD.A"
   },
@@ -1133,7 +1133,7 @@
    "denom": "BASE_ASSET",
    "ticker": "NEARUSDT",
    "has_ls": true,
-   "oi_usd": 70680524.52000001,
+   "oi_usd": 67228732.4904,
    "mexc": null,
    "spot": "NEARUSD.A"
   },
@@ -1143,7 +1143,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ZECUSDT",
    "has_ls": true,
-   "oi_usd": 67812553.2421,
+   "oi_usd": 63538914.634799995,
    "mexc": null,
    "spot": "ZECUSD.A"
   },
@@ -1153,7 +1153,7 @@
    "denom": "BASE_ASSET",
    "ticker": "DOGEUSDT",
    "has_ls": true,
-   "oi_usd": 56108781.63828,
+   "oi_usd": 55048947.612799995,
    "mexc": null,
    "spot": "DOGEUSD.A"
   },
@@ -1163,7 +1163,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ENAUSDT",
    "has_ls": true,
-   "oi_usd": 51512420.79914,
+   "oi_usd": 49969968.960599996,
    "mexc": null,
    "spot": "ENAUSD.A"
   },
@@ -1173,7 +1173,7 @@
    "denom": "BASE_ASSET",
    "ticker": "TRXUSDT",
    "has_ls": true,
-   "oi_usd": 50301571.1782,
+   "oi_usd": 49655736.045,
    "mexc": null,
    "spot": "TRXUSD.A"
   },
@@ -1183,7 +1183,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LTCUSDT",
    "has_ls": true,
-   "oi_usd": 45433947.515999995,
+   "oi_usd": 44734117.769999996,
    "mexc": null,
    "spot": "LTCUSD.A"
   },
@@ -1193,7 +1193,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LINKUSDT",
    "has_ls": true,
-   "oi_usd": 42053063.335599996,
+   "oi_usd": 40997847.552,
    "mexc": null,
    "spot": "LINKUSDT.A"
   },
@@ -1203,7 +1203,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ADAUSDT",
    "has_ls": true,
-   "oi_usd": 41853684.036800005,
+   "oi_usd": 40090904.971,
    "mexc": null,
    "spot": "ADAUSD.A"
   },
@@ -1213,7 +1213,7 @@
    "denom": "BASE_ASSET",
    "ticker": "SUIUSDT",
    "has_ls": true,
-   "oi_usd": 39296574.91599999,
+   "oi_usd": 37023457.888,
    "mexc": null,
    "spot": "SUIUSD.A"
   },
@@ -1223,29 +1223,9 @@
    "denom": "BASE_ASSET",
    "ticker": "1000PEPEUSDT",
    "has_ls": true,
-   "oi_usd": 38844026.549399994,
+   "oi_usd": 35264124.0656,
    "mexc": null,
    "spot": null
-  },
-  {
-   "symbol": "AAVEUSDT.6",
-   "base": "AAVE",
-   "denom": "BASE_ASSET",
-   "ticker": "AAVEUSDT",
-   "has_ls": true,
-   "oi_usd": 35461770.17699999,
-   "mexc": null,
-   "spot": "AAVEUSD.A"
-  },
-  {
-   "symbol": "AVAXUSDT.6",
-   "base": "AVAX",
-   "denom": "BASE_ASSET",
-   "ticker": "AVAXUSDT",
-   "has_ls": true,
-   "oi_usd": 34897098.49600001,
-   "mexc": null,
-   "spot": "AVAXUSD.A"
   },
   {
    "symbol": "WLDUSDT.6",
@@ -1253,9 +1233,29 @@
    "denom": "BASE_ASSET",
    "ticker": "WLDUSDT",
    "has_ls": true,
-   "oi_usd": 33738865.152160004,
+   "oi_usd": 32948757.0572,
    "mexc": null,
    "spot": "WLDUSD.A"
+  },
+  {
+   "symbol": "AVAXUSDT.6",
+   "base": "AVAX",
+   "denom": "BASE_ASSET",
+   "ticker": "AVAXUSDT",
+   "has_ls": true,
+   "oi_usd": 29240330.7808,
+   "mexc": null,
+   "spot": "AVAXUSD.A"
+  },
+  {
+   "symbol": "AAVEUSDT.6",
+   "base": "AAVE",
+   "denom": "BASE_ASSET",
+   "ticker": "AAVEUSDT",
+   "has_ls": true,
+   "oi_usd": 28813275.3385,
+   "mexc": null,
+   "spot": "AAVEUSD.A"
   },
   {
    "symbol": "VVVUSDT.6",
@@ -1263,19 +1263,9 @@
    "denom": "BASE_ASSET",
    "ticker": "VVVUSDT",
    "has_ls": true,
-   "oi_usd": 30375393.0058,
+   "oi_usd": 28223049.4299,
    "mexc": null,
    "spot": "sVVVUSDT.6"
-  },
-  {
-   "symbol": "UNIUSDT.6",
-   "base": "UNI",
-   "denom": "BASE_ASSET",
-   "ticker": "UNIUSDT",
-   "has_ls": true,
-   "oi_usd": 30070569.9224,
-   "mexc": null,
-   "spot": "UNIUSD.A"
   },
   {
    "symbol": "TAOUSDT.6",
@@ -1283,9 +1273,19 @@
    "denom": "BASE_ASSET",
    "ticker": "TAOUSDT",
    "has_ls": true,
-   "oi_usd": 28678997.583059996,
+   "oi_usd": 27745981.04628,
    "mexc": null,
    "spot": "TAOUSD.A"
+  },
+  {
+   "symbol": "UNIUSDT.6",
+   "base": "UNI",
+   "denom": "BASE_ASSET",
+   "ticker": "UNIUSDT",
+   "has_ls": true,
+   "oi_usd": 26674793.552000005,
+   "mexc": null,
+   "spot": "UNIUSD.A"
   },
   {
    "symbol": "STRKUSDT.6",
@@ -1293,7 +1293,7 @@
    "denom": "BASE_ASSET",
    "ticker": "STRKUSDT",
    "has_ls": true,
-   "oi_usd": 28148916.479683995,
+   "oi_usd": 25791839.91624,
    "mexc": null,
    "spot": "STRKUSD.A"
   },
@@ -1303,7 +1303,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ASTERUSDT",
    "has_ls": true,
-   "oi_usd": 24401940.84,
+   "oi_usd": 24237675.324,
    "mexc": null,
    "spot": "ASTERUSD.A"
   },
@@ -1313,7 +1313,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ONDOUSDT",
    "has_ls": true,
-   "oi_usd": 22379211.7612,
+   "oi_usd": 24116657.723100003,
    "mexc": null,
    "spot": "ONDOUSD.A"
   },
@@ -1323,7 +1323,7 @@
    "denom": "BASE_ASSET",
    "ticker": "PUMPFUNUSDT",
    "has_ls": true,
-   "oi_usd": 21412485.0368,
+   "oi_usd": 19594299.5834,
    "mexc": null,
    "spot": "PUMPUSD.A"
   },
@@ -1333,19 +1333,9 @@
    "denom": "BASE_ASSET",
    "ticker": "PIEVERSEUSDT",
    "has_ls": true,
-   "oi_usd": 19310288.8644,
+   "oi_usd": 18881203.4204,
    "mexc": null,
    "spot": "sPIEVERSEUSDT.6"
-  },
-  {
-   "symbol": "XMRUSDT.6",
-   "base": "XMR",
-   "denom": "BASE_ASSET",
-   "ticker": "XMRUSDT",
-   "has_ls": true,
-   "oi_usd": 18640173.5676,
-   "mexc": null,
-   "spot": "XMRUSDT.K"
   },
   {
    "symbol": "BCHUSDT.6",
@@ -1353,19 +1343,9 @@
    "denom": "BASE_ASSET",
    "ticker": "BCHUSDT",
    "has_ls": true,
-   "oi_usd": 18542984.418,
+   "oi_usd": 18512977.9544,
    "mexc": null,
    "spot": "BCHUSD.A"
-  },
-  {
-   "symbol": "XLMUSDT.6",
-   "base": "XLM",
-   "denom": "BASE_ASSET",
-   "ticker": "XLMUSDT",
-   "has_ls": true,
-   "oi_usd": 18250865.5992,
-   "mexc": null,
-   "spot": "XLMUSD.A"
   },
   {
    "symbol": "LITUSDT.6",
@@ -1373,7 +1353,7 @@
    "denom": "BASE_ASSET",
    "ticker": "LITUSDT",
    "has_ls": true,
-   "oi_usd": 17777013.91785,
+   "oi_usd": 17768098.98136,
    "mexc": null,
    "spot": "sLITUSDT.6"
   },
@@ -1383,9 +1363,39 @@
    "denom": "BASE_ASSET",
    "ticker": "TRUMPUSDT",
    "has_ls": true,
-   "oi_usd": 16081828.4304,
+   "oi_usd": 16563726.010400001,
    "mexc": null,
    "spot": "TRUMPUSD.A"
+  },
+  {
+   "symbol": "XLMUSDT.6",
+   "base": "XLM",
+   "denom": "BASE_ASSET",
+   "ticker": "XLMUSDT",
+   "has_ls": true,
+   "oi_usd": 16406731.887,
+   "mexc": null,
+   "spot": "XLMUSD.A"
+  },
+  {
+   "symbol": "XMRUSDT.6",
+   "base": "XMR",
+   "denom": "BASE_ASSET",
+   "ticker": "XMRUSDT",
+   "has_ls": true,
+   "oi_usd": 16376032.924999999,
+   "mexc": null,
+   "spot": "XMRUSDT.K"
+  },
+  {
+   "symbol": "HBARUSDT.6",
+   "base": "HBAR",
+   "denom": "BASE_ASSET",
+   "ticker": "HBARUSDT",
+   "has_ls": true,
+   "oi_usd": 12783150.204000002,
+   "mexc": null,
+   "spot": "HBARUSD.A"
   },
   {
    "symbol": "ALGOUSDT.6",
@@ -1393,29 +1403,9 @@
    "denom": "BASE_ASSET",
    "ticker": "ALGOUSDT",
    "has_ls": true,
-   "oi_usd": 14568618.833616,
+   "oi_usd": 12647026.298158,
    "mexc": null,
    "spot": "ALGOUSD.A"
-  },
-  {
-   "symbol": "INITUSDT.6",
-   "base": "INIT",
-   "denom": "BASE_ASSET",
-   "ticker": "INITUSDT",
-   "has_ls": true,
-   "oi_usd": 14446589.1172,
-   "mexc": null,
-   "spot": "INITUSD.A"
-  },
-  {
-   "symbol": "FIGHTUSDT.6",
-   "base": "FIGHT",
-   "denom": "BASE_ASSET",
-   "ticker": "FIGHTUSDT",
-   "has_ls": true,
-   "oi_usd": 14198202.28404,
-   "mexc": null,
-   "spot": "sFIGHTUSDT.6"
   },
   {
    "symbol": "MNTUSDT.6",
@@ -1423,19 +1413,9 @@
    "denom": "BASE_ASSET",
    "ticker": "MNTUSDT",
    "has_ls": true,
-   "oi_usd": 13927707.0702,
+   "oi_usd": 12512226.64476,
    "mexc": null,
    "spot": "sMNTUSDT.6"
-  },
-  {
-   "symbol": "GRAMUSDT.6",
-   "base": "GRAM",
-   "denom": "BASE_ASSET",
-   "ticker": "GRAMUSDT",
-   "has_ls": true,
-   "oi_usd": 13522399.9344,
-   "mexc": null,
-   "spot": "GRAMUSD.A"
   },
   {
    "symbol": "GRASSUSDT.6",
@@ -1443,7 +1423,7 @@
    "denom": "BASE_ASSET",
    "ticker": "GRASSUSDT",
    "has_ls": true,
-   "oi_usd": 13207705.195600001,
+   "oi_usd": 12224031.531000001,
    "mexc": null,
    "spot": "sGRASSUSDT.6"
   },
@@ -1453,29 +1433,19 @@
    "denom": "BASE_ASSET",
    "ticker": "XPLUSDT",
    "has_ls": true,
-   "oi_usd": 13039484.985100001,
+   "oi_usd": 11836109.166,
    "mexc": null,
    "spot": "XPLUSD.A"
   },
   {
-   "symbol": "HBARUSDT.6",
-   "base": "HBAR",
+   "symbol": "GRAMUSDT.6",
+   "base": "GRAM",
    "denom": "BASE_ASSET",
-   "ticker": "HBARUSDT",
+   "ticker": "GRAMUSDT",
    "has_ls": true,
-   "oi_usd": 13038486.222,
+   "oi_usd": 11818185.02,
    "mexc": null,
-   "spot": "HBARUSD.A"
-  },
-  {
-   "symbol": "ARBUSDT.6",
-   "base": "ARB",
-   "denom": "BASE_ASSET",
-   "ticker": "ARBUSDT",
-   "has_ls": true,
-   "oi_usd": 12729179.587464,
-   "mexc": null,
-   "spot": "ARB_USD.A"
+   "spot": "GRAMUSD.A"
   },
   {
    "symbol": "ZROUSDT.6",
@@ -1483,7 +1453,7 @@
    "denom": "BASE_ASSET",
    "ticker": "ZROUSDT",
    "has_ls": true,
-   "oi_usd": 12689221.06296,
+   "oi_usd": 11779559.54912,
    "mexc": null,
    "spot": "ZROUSD.A"
   },
@@ -1493,19 +1463,29 @@
    "denom": "BASE_ASSET",
    "ticker": "DOTUSDT",
    "has_ls": true,
-   "oi_usd": 11653276.7274,
+   "oi_usd": 11445750.94416,
    "mexc": null,
    "spot": "DOTUSD.A"
   },
   {
-   "symbol": "INJUSDT.6",
-   "base": "INJ",
+   "symbol": "ARBUSDT.6",
+   "base": "ARB",
    "denom": "BASE_ASSET",
-   "ticker": "INJUSDT",
+   "ticker": "ARBUSDT",
    "has_ls": true,
-   "oi_usd": 10216009.68,
+   "oi_usd": 11111185.028384,
    "mexc": null,
-   "spot": "INJUSD.A"
+   "spot": "ARB_USD.A"
+  },
+  {
+   "symbol": "FIGHTUSDT.6",
+   "base": "FIGHT",
+   "denom": "BASE_ASSET",
+   "ticker": "FIGHTUSDT",
+   "has_ls": true,
+   "oi_usd": 10774899.46248,
+   "mexc": null,
+   "spot": "sFIGHTUSDT.6"
   },
   {
    "symbol": "CCUSDT.6",
@@ -1513,9 +1493,19 @@
    "denom": "BASE_ASSET",
    "ticker": "CCUSDT",
    "has_ls": true,
-   "oi_usd": 10061110.48602,
+   "oi_usd": 10725516.48888,
    "mexc": null,
    "spot": "sCCUSDT.6"
+  },
+  {
+   "symbol": "INJUSDT.6",
+   "base": "INJ",
+   "denom": "BASE_ASSET",
+   "ticker": "INJUSDT",
+   "has_ls": true,
+   "oi_usd": 10603395.690799998,
+   "mexc": null,
+   "spot": "INJUSD.A"
   },
   {
    "symbol": "AEROUSDT.6",
@@ -1523,19 +1513,9 @@
    "denom": "BASE_ASSET",
    "ticker": "AEROUSDT",
    "has_ls": true,
-   "oi_usd": 10048343.7016,
+   "oi_usd": 9577702.673,
    "mexc": null,
    "spot": "AEROUSD.A"
-  },
-  {
-   "symbol": "PONSUSDT.6",
-   "base": "PONS",
-   "denom": "BASE_ASSET",
-   "ticker": "PONSUSDT",
-   "has_ls": true,
-   "oi_usd": 9655277.272,
-   "mexc": null,
-   "spot": "sPONSUSDT.6"
   },
   {
    "symbol": "APTUSDT.6",
@@ -1543,49 +1523,19 @@
    "denom": "BASE_ASSET",
    "ticker": "APTUSDT",
    "has_ls": true,
-   "oi_usd": 9475272.262112001,
+   "oi_usd": 9363521.404424,
    "mexc": null,
    "spot": "APTUSD.A"
   },
   {
-   "symbol": "USELESSUSDT.6",
-   "base": "USELESS",
+   "symbol": "PONSUSDT.6",
+   "base": "PONS",
    "denom": "BASE_ASSET",
-   "ticker": "USELESSUSDT",
+   "ticker": "PONSUSDT",
    "has_ls": true,
-   "oi_usd": 9060656.387200002,
+   "oi_usd": 8711602.932,
    "mexc": null,
-   "spot": "USELESSUSD.C"
-  },
-  {
-   "symbol": "ICNTUSDT.6",
-   "base": "ICNT",
-   "denom": "BASE_ASSET",
-   "ticker": "ICNTUSDT",
-   "has_ls": true,
-   "oi_usd": 8912107.393199999,
-   "mexc": null,
-   "spot": "sICNTUSDT.6"
-  },
-  {
-   "symbol": "ETHFIUSDT.6",
-   "base": "ETHFI",
-   "denom": "BASE_ASSET",
-   "ticker": "ETHFIUSDT",
-   "has_ls": true,
-   "oi_usd": 8622415.171799999,
-   "mexc": null,
-   "spot": "ETHFIUSD.A"
-  },
-  {
-   "symbol": "SKYAI1USDT.6",
-   "base": "SKYAI",
-   "denom": "BASE_ASSET",
-   "ticker": "SKYAI1USDT",
-   "has_ls": true,
-   "oi_usd": 8327483.668,
-   "mexc": null,
-   "spot": "SKYAIUSD.P"
+   "spot": "sPONSUSDT.6"
   },
   {
    "symbol": "CAPUSDT.6",
@@ -1593,89 +1543,19 @@
    "denom": "BASE_ASSET",
    "ticker": "CAPUSDT",
    "has_ls": true,
-   "oi_usd": 8124050.994,
+   "oi_usd": 8434861.76,
    "mexc": null,
    "spot": "sCAPUSDT.6"
   },
   {
-   "symbol": "LDOUSDT.6",
-   "base": "LDO",
+   "symbol": "ETHFIUSDT.6",
+   "base": "ETHFI",
    "denom": "BASE_ASSET",
-   "ticker": "LDOUSDT",
+   "ticker": "ETHFIUSDT",
    "has_ls": true,
-   "oi_usd": 8114958.8324,
+   "oi_usd": 8058857.72604,
    "mexc": null,
-   "spot": "LDOUSD.A"
-  },
-  {
-   "symbol": "QNTUSDT.6",
-   "base": "QNT",
-   "denom": "BASE_ASSET",
-   "ticker": "QNTUSDT",
-   "has_ls": true,
-   "oi_usd": 8064461.741199999,
-   "mexc": null,
-   "spot": "QNTUSD.A"
-  },
-  {
-   "symbol": "PENGUUSDT.6",
-   "base": "PENGU",
-   "denom": "BASE_ASSET",
-   "ticker": "PENGUUSDT",
-   "has_ls": true,
-   "oi_usd": 7828691.847,
-   "mexc": null,
-   "spot": "PENGUUSD.A"
-  },
-  {
-   "symbol": "BTWUSDT.6",
-   "base": "BTW",
-   "denom": "BASE_ASSET",
-   "ticker": "BTWUSDT",
-   "has_ls": true,
-   "oi_usd": 7732018.496,
-   "mexc": null,
-   "spot": "BTWUSD.P"
-  },
-  {
-   "symbol": "POLUSDT.6",
-   "base": "POL",
-   "denom": "BASE_ASSET",
-   "ticker": "POLUSDT",
-   "has_ls": true,
-   "oi_usd": 7482369.220079999,
-   "mexc": null,
-   "spot": "POLUSD.A"
-  },
-  {
-   "symbol": "WLFIUSDT.6",
-   "base": "WLFI",
-   "denom": "BASE_ASSET",
-   "ticker": "WLFIUSDT",
-   "has_ls": true,
-   "oi_usd": 7412204.16456,
-   "mexc": null,
-   "spot": "WLFIUSD.A"
-  },
-  {
-   "symbol": "ICPUSDT.6",
-   "base": "ICP",
-   "denom": "BASE_ASSET",
-   "ticker": "ICPUSDT",
-   "has_ls": true,
-   "oi_usd": 7056077.738399999,
-   "mexc": null,
-   "spot": "ICPUSD.A"
-  },
-  {
-   "symbol": "ATOMUSDT.6",
-   "base": "ATOM",
-   "denom": "BASE_ASSET",
-   "ticker": "ATOMUSDT",
-   "has_ls": true,
-   "oi_usd": 7044393.824999999,
-   "mexc": null,
-   "spot": "ATOMUSD.A"
+   "spot": "ETHFIUSD.A"
   },
   {
    "symbol": "SOXSUSDT.6",
@@ -1683,9 +1563,69 @@
    "denom": "BASE_ASSET",
    "ticker": "SOXSUSDT",
    "has_ls": true,
-   "oi_usd": 6996997.868200001,
+   "oi_usd": 8002586.516399999,
    "mexc": null,
    "spot": "SOXSUSD.P"
+  },
+  {
+   "symbol": "ICNTUSDT.6",
+   "base": "ICNT",
+   "denom": "BASE_ASSET",
+   "ticker": "ICNTUSDT",
+   "has_ls": true,
+   "oi_usd": 7838561.3256,
+   "mexc": null,
+   "spot": "sICNTUSDT.6"
+  },
+  {
+   "symbol": "USELESSUSDT.6",
+   "base": "USELESS",
+   "denom": "BASE_ASSET",
+   "ticker": "USELESSUSDT",
+   "has_ls": true,
+   "oi_usd": 7656292.87424,
+   "mexc": null,
+   "spot": "USELESSUSD.C"
+  },
+  {
+   "symbol": "PENGUUSDT.6",
+   "base": "PENGU",
+   "denom": "BASE_ASSET",
+   "ticker": "PENGUUSDT",
+   "has_ls": true,
+   "oi_usd": 7614381.760199999,
+   "mexc": null,
+   "spot": "PENGUUSD.A"
+  },
+  {
+   "symbol": "QNTUSDT.6",
+   "base": "QNT",
+   "denom": "BASE_ASSET",
+   "ticker": "QNTUSDT",
+   "has_ls": true,
+   "oi_usd": 7511058.172800001,
+   "mexc": null,
+   "spot": "QNTUSD.A"
+  },
+  {
+   "symbol": "LDOUSDT.6",
+   "base": "LDO",
+   "denom": "BASE_ASSET",
+   "ticker": "LDOUSDT",
+   "has_ls": true,
+   "oi_usd": 7447839.05902,
+   "mexc": null,
+   "spot": "LDOUSD.A"
+  },
+  {
+   "symbol": "POLUSDT.6",
+   "base": "POL",
+   "denom": "BASE_ASSET",
+   "ticker": "POLUSDT",
+   "has_ls": true,
+   "oi_usd": 7139118.3136,
+   "mexc": null,
+   "spot": "POLUSD.A"
   },
   {
    "symbol": "FILUSDT.6",
@@ -1693,19 +1633,29 @@
    "denom": "BASE_ASSET",
    "ticker": "FILUSDT",
    "has_ls": true,
-   "oi_usd": 6989763.21736,
+   "oi_usd": 6997036.5163199995,
    "mexc": null,
    "spot": "FILUSD.A"
   },
   {
-   "symbol": "FARTCOINUSDT.6",
-   "base": "FARTCOIN",
+   "symbol": "ATOMUSDT.6",
+   "base": "ATOM",
    "denom": "BASE_ASSET",
-   "ticker": "FARTCOINUSDT",
+   "ticker": "ATOMUSDT",
    "has_ls": true,
-   "oi_usd": 6965060.66178,
+   "oi_usd": 6839168.0204,
    "mexc": null,
-   "spot": "FARTCOINUSD.C"
+   "spot": "ATOMUSD.A"
+  },
+  {
+   "symbol": "ICPUSDT.6",
+   "base": "ICP",
+   "denom": "BASE_ASSET",
+   "ticker": "ICPUSDT",
+   "has_ls": true,
+   "oi_usd": 6819369.539400001,
+   "mexc": null,
+   "spot": "ICPUSD.A"
   },
   {
    "symbol": "ARXUSDT.6",
@@ -1713,19 +1663,29 @@
    "denom": "BASE_ASSET",
    "ticker": "ARXUSDT",
    "has_ls": true,
-   "oi_usd": 6923238.604800001,
+   "oi_usd": 6773589.983999999,
    "mexc": null,
    "spot": "sARXUSDT.6"
   },
   {
-   "symbol": "WIFUSDT.6",
-   "base": "WIF",
+   "symbol": "WLFIUSDT.6",
+   "base": "WLFI",
    "denom": "BASE_ASSET",
-   "ticker": "WIFUSDT",
+   "ticker": "WLFIUSDT",
    "has_ls": true,
-   "oi_usd": 6721047.913199999,
+   "oi_usd": 6768508.92838,
    "mexc": null,
-   "spot": "WIFUSD.A"
+   "spot": "WLFIUSD.A"
+  },
+  {
+   "symbol": "FARTCOINUSDT.6",
+   "base": "FARTCOIN",
+   "denom": "BASE_ASSET",
+   "ticker": "FARTCOINUSDT",
+   "has_ls": true,
+   "oi_usd": 6719660.09486,
+   "mexc": null,
+   "spot": "FARTCOINUSD.C"
   },
   {
    "symbol": "FFUSDT.6",
@@ -1733,19 +1693,29 @@
    "denom": "BASE_ASSET",
    "ticker": "FFUSDT",
    "has_ls": true,
-   "oi_usd": 6640282.875840001,
+   "oi_usd": 6335517.1656,
    "mexc": null,
    "spot": "FFUSD.A"
   },
   {
-   "symbol": "ETCUSDT.6",
-   "base": "ETC",
+   "symbol": "BTWUSDT.6",
+   "base": "BTW",
    "denom": "BASE_ASSET",
-   "ticker": "ETCUSDT",
+   "ticker": "BTWUSDT",
    "has_ls": true,
-   "oi_usd": 6627278.3948,
+   "oi_usd": 6296906.424,
    "mexc": null,
-   "spot": "ETCUSD.A"
+   "spot": "BTWUSD.P"
+  },
+  {
+   "symbol": "WIFUSDT.6",
+   "base": "WIF",
+   "denom": "BASE_ASSET",
+   "ticker": "WIFUSDT",
+   "has_ls": true,
+   "oi_usd": 6259551.7352,
+   "mexc": null,
+   "spot": "WIFUSD.A"
   },
   {
    "symbol": "METAUSDT.6",
@@ -1753,19 +1723,9 @@
    "denom": "BASE_ASSET",
    "ticker": "METAUSDT",
    "has_ls": true,
-   "oi_usd": 6528036.003999999,
+   "oi_usd": 6257333.257999999,
    "mexc": null,
    "spot": "METAUSD.P"
-  },
-  {
-   "symbol": "CRVUSDT.6",
-   "base": "CRV",
-   "denom": "BASE_ASSET",
-   "ticker": "CRVUSDT",
-   "has_ls": true,
-   "oi_usd": 6277728.26304,
-   "mexc": null,
-   "spot": "CRVUSD.A"
   },
   {
    "symbol": "OPUSDT.6",
@@ -1773,49 +1733,39 @@
    "denom": "BASE_ASSET",
    "ticker": "OPUSDT",
    "has_ls": true,
-   "oi_usd": 6042562.23017,
+   "oi_usd": 6206602.647288,
    "mexc": null,
    "spot": "OPUSD.A"
   },
   {
-   "symbol": "MORPHOUSDT.6",
-   "base": "MORPHO",
+   "symbol": "CRVUSDT.6",
+   "base": "CRV",
    "denom": "BASE_ASSET",
-   "ticker": "MORPHOUSDT",
+   "ticker": "CRVUSDT",
    "has_ls": true,
-   "oi_usd": 5547687.527199999,
+   "oi_usd": 6003631.76684,
    "mexc": null,
-   "spot": "MORPHOUSD.A"
+   "spot": "CRVUSD.A"
   },
   {
-   "symbol": "SPXUSDT.6",
-   "base": "SPX",
+   "symbol": "INITUSDT.6",
+   "base": "INIT",
    "denom": "BASE_ASSET",
-   "ticker": "SPXUSDT",
+   "ticker": "INITUSDT",
    "has_ls": true,
-   "oi_usd": 5447753.633599999,
+   "oi_usd": 5853218.30658,
    "mexc": null,
-   "spot": "sSPXUSDT.6"
+   "spot": "INITUSD.A"
   },
   {
-   "symbol": "TIAUSDT.6",
-   "base": "TIA",
+   "symbol": "ETCUSDT.6",
+   "base": "ETC",
    "denom": "BASE_ASSET",
-   "ticker": "TIAUSDT",
+   "ticker": "ETCUSDT",
    "has_ls": true,
-   "oi_usd": 5345481.46086,
+   "oi_usd": 5708214.319200001,
    "mexc": null,
-   "spot": "TIAUSD.A"
-  },
-  {
-   "symbol": "EGLDUSDT.6",
-   "base": "EGLD",
-   "denom": "BASE_ASSET",
-   "ticker": "EGLDUSDT",
-   "has_ls": true,
-   "oi_usd": 5197038.74682,
-   "mexc": null,
-   "spot": "EGLDUSD.A"
+   "spot": "ETCUSD.A"
   },
   {
    "symbol": "TQQQUSDT.6",
@@ -1823,9 +1773,29 @@
    "denom": "BASE_ASSET",
    "ticker": "TQQQUSDT",
    "has_ls": true,
-   "oi_usd": 5177937.654,
+   "oi_usd": 5548048.384800001,
    "mexc": null,
    "spot": "TQQQUSD.P"
+  },
+  {
+   "symbol": "SPXUSDT.6",
+   "base": "SPX",
+   "denom": "BASE_ASSET",
+   "ticker": "SPXUSDT",
+   "has_ls": true,
+   "oi_usd": 5359250.5152,
+   "mexc": null,
+   "spot": "sSPXUSDT.6"
+  },
+  {
+   "symbol": "MORPHOUSDT.6",
+   "base": "MORPHO",
+   "denom": "BASE_ASSET",
+   "ticker": "MORPHOUSDT",
+   "has_ls": true,
+   "oi_usd": 5220239.7566,
+   "mexc": null,
+   "spot": "MORPHOUSD.A"
   },
   {
    "symbol": "JUPUSDT.6",
@@ -1833,19 +1803,29 @@
    "denom": "BASE_ASSET",
    "ticker": "JUPUSDT",
    "has_ls": true,
-   "oi_usd": 5159320.824,
+   "oi_usd": 5115911.643,
    "mexc": null,
    "spot": "JUPUSD.A"
   },
   {
-   "symbol": "MONUSDT.6",
-   "base": "MON",
+   "symbol": "SQQQUSDT.6",
+   "base": "SQQQ",
    "denom": "BASE_ASSET",
-   "ticker": "MONUSDT",
+   "ticker": "SQQQUSDT",
    "has_ls": true,
-   "oi_usd": 4837091.904,
+   "oi_usd": 4849276.1282,
    "mexc": null,
-   "spot": "MONUSD.A"
+   "spot": null
+  },
+  {
+   "symbol": "TIAUSDT.6",
+   "base": "TIA",
+   "denom": "BASE_ASSET",
+   "ticker": "TIAUSDT",
+   "has_ls": true,
+   "oi_usd": 4837439.55024,
+   "mexc": null,
+   "spot": "TIAUSD.A"
   },
   {
    "symbol": "PENDLEUSDT.6",
@@ -1853,7 +1833,7 @@
    "denom": "BASE_ASSET",
    "ticker": "PENDLEUSDT",
    "has_ls": true,
-   "oi_usd": 4823076.9594,
+   "oi_usd": 4711114.8002,
    "mexc": null,
    "spot": "PENDLEUSD.A"
   },
@@ -1863,199 +1843,9 @@
    "denom": "BASE_ASSET",
    "ticker": "PYTHUSDT",
    "has_ls": true,
-   "oi_usd": 4675472.27544,
+   "oi_usd": 4502827.64412,
    "mexc": null,
    "spot": "PYTHUSD.A"
-  },
-  {
-   "symbol": "POWERUSDT.6",
-   "base": "POWER",
-   "denom": "BASE_ASSET",
-   "ticker": "POWERUSDT",
-   "has_ls": true,
-   "oi_usd": 4609541.440160001,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "SEIUSDT.6",
-   "base": "SEI",
-   "denom": "BASE_ASSET",
-   "ticker": "SEIUSDT",
-   "has_ls": true,
-   "oi_usd": 4583539.06062,
-   "mexc": null,
-   "spot": "SEIUSD.A"
-  },
-  {
-   "symbol": "ARIAUSDT.6",
-   "base": "ARIA",
-   "denom": "BASE_ASSET",
-   "ticker": "ARIAUSDT",
-   "has_ls": true,
-   "oi_usd": 4563153.1239599995,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "VIRTUALUSDT.6",
-   "base": "VIRTUAL",
-   "denom": "BASE_ASSET",
-   "ticker": "VIRTUALUSDT",
-   "has_ls": true,
-   "oi_usd": 4411038.099599999,
-   "mexc": null,
-   "spot": "VIRTUALUSD.A"
-  },
-  {
-   "symbol": "SNXXUSDT.6",
-   "base": "SNXX",
-   "denom": "BASE_ASSET",
-   "ticker": "SNXXUSDT",
-   "has_ls": true,
-   "oi_usd": 4403095.780859999,
-   "mexc": null,
-   "spot": "SNXXUSD.P"
-  },
-  {
-   "symbol": "BMNRUSDT.6",
-   "base": "BMNR",
-   "denom": "BASE_ASSET",
-   "ticker": "BMNRUSDT",
-   "has_ls": true,
-   "oi_usd": 4380852.7464,
-   "mexc": null,
-   "spot": "BMNRUSD.P"
-  },
-  {
-   "symbol": "EIGENUSDT.6",
-   "base": "EIGEN",
-   "denom": "BASE_ASSET",
-   "ticker": "EIGENUSDT",
-   "has_ls": true,
-   "oi_usd": 4353729.639,
-   "mexc": null,
-   "spot": "EIGENUSD.A"
-  },
-  {
-   "symbol": "SKYUSDT.6",
-   "base": "SKY",
-   "denom": "BASE_ASSET",
-   "ticker": "SKYUSDT",
-   "has_ls": true,
-   "oi_usd": 4337953.783,
-   "mexc": null,
-   "spot": "SKYUSD.A"
-  },
-  {
-   "symbol": "OUSDT.6",
-   "base": "O",
-   "denom": "BASE_ASSET",
-   "ticker": "OUSDT",
-   "has_ls": true,
-   "oi_usd": 4212457.038,
-   "mexc": null,
-   "spot": "OUSD.C"
-  },
-  {
-   "symbol": "RIVERUSDT.6",
-   "base": "RIVER",
-   "denom": "BASE_ASSET",
-   "ticker": "RIVERUSDT",
-   "has_ls": true,
-   "oi_usd": 4188084.5278200004,
-   "mexc": null,
-   "spot": "RIVERUSD.K"
-  },
-  {
-   "symbol": "CASHCATUSDT.6",
-   "base": "CASHCAT",
-   "denom": "BASE_ASSET",
-   "ticker": "CASHCATUSDT",
-   "has_ls": true,
-   "oi_usd": 4153331.0728,
-   "mexc": null,
-   "spot": "CASHCATUSD.P"
-  },
-  {
-   "symbol": "ZEREBROUSDT.6",
-   "base": "ZEREBRO",
-   "denom": "BASE_ASSET",
-   "ticker": "ZEREBROUSDT",
-   "has_ls": true,
-   "oi_usd": 4060836.36608,
-   "mexc": null,
-   "spot": "sZEREBROUSDT.6"
-  },
-  {
-   "symbol": "EVAAUSDT.6",
-   "base": "EVAA",
-   "denom": "BASE_ASSET",
-   "ticker": "EVAAUSDT",
-   "has_ls": true,
-   "oi_usd": 4026615.9414,
-   "mexc": null,
-   "spot": "EVAAUSD.K"
-  },
-  {
-   "symbol": "BLESSUSDT.6",
-   "base": "BLESS",
-   "denom": "BASE_ASSET",
-   "ticker": "BLESSUSDT",
-   "has_ls": true,
-   "oi_usd": 3937834.6636,
-   "mexc": null,
-   "spot": "BLESSUSD.K"
-  },
-  {
-   "symbol": "MMTUSDT.6",
-   "base": "MMT",
-   "denom": "BASE_ASSET",
-   "ticker": "MMTUSDT",
-   "has_ls": true,
-   "oi_usd": 3895243.219,
-   "mexc": null,
-   "spot": "MMTUSD.A"
-  },
-  {
-   "symbol": "STXUSDT.6",
-   "base": "STX",
-   "denom": "BASE_ASSET",
-   "ticker": "STXUSDT",
-   "has_ls": true,
-   "oi_usd": 3883359.9009599998,
-   "mexc": null,
-   "spot": "STXUSD.A"
-  },
-  {
-   "symbol": "EDENUSDT.6",
-   "base": "EDEN",
-   "denom": "BASE_ASSET",
-   "ticker": "EDENUSDT",
-   "has_ls": true,
-   "oi_usd": 3773799.2347999997,
-   "mexc": null,
-   "spot": "EDENUSD.A"
-  },
-  {
-   "symbol": "BEAMUSDT.6",
-   "base": "BEAM",
-   "denom": "BASE_ASSET",
-   "ticker": "BEAMUSDT",
-   "has_ls": true,
-   "oi_usd": 3611360.9733599997,
-   "mexc": null,
-   "spot": "BEAMUSD.A"
-  },
-  {
-   "symbol": "ETHBTCUSDT.6",
-   "base": "ETHBTC",
-   "denom": "BASE_ASSET",
-   "ticker": "ETHBTCUSDT",
-   "has_ls": true,
-   "oi_usd": 3519498.1626000004,
-   "mexc": null,
-   "spot": null
   },
   {
    "symbol": "TRUSTUSDT.6",
@@ -2063,19 +1853,219 @@
    "denom": "BASE_ASSET",
    "ticker": "TRUSTUSDT",
    "has_ls": true,
-   "oi_usd": 3514833.4625999997,
+   "oi_usd": 4493386.64136,
    "mexc": null,
    "spot": "TRUSTUSD.C"
   },
   {
-   "symbol": "VETUSDT.6",
-   "base": "VET",
+   "symbol": "ARIAUSDT.6",
+   "base": "ARIA",
    "denom": "BASE_ASSET",
-   "ticker": "VETUSDT",
+   "ticker": "ARIAUSDT",
    "has_ls": true,
-   "oi_usd": 3495586.4406720004,
+   "oi_usd": 4487518.99344,
    "mexc": null,
-   "spot": "VETUSD.A"
+   "spot": null
+  },
+  {
+   "symbol": "MONUSDT.6",
+   "base": "MON",
+   "denom": "BASE_ASSET",
+   "ticker": "MONUSDT",
+   "has_ls": true,
+   "oi_usd": 4396950.14444,
+   "mexc": null,
+   "spot": "MONUSD.A"
+  },
+  {
+   "symbol": "SEIUSDT.6",
+   "base": "SEI",
+   "denom": "BASE_ASSET",
+   "ticker": "SEIUSDT",
+   "has_ls": true,
+   "oi_usd": 4279998.4788,
+   "mexc": null,
+   "spot": "SEIUSD.A"
+  },
+  {
+   "symbol": "BMNRUSDT.6",
+   "base": "BMNR",
+   "denom": "BASE_ASSET",
+   "ticker": "BMNRUSDT",
+   "has_ls": true,
+   "oi_usd": 4201097.3004,
+   "mexc": null,
+   "spot": "BMNRUSD.P"
+  },
+  {
+   "symbol": "SKYUSDT.6",
+   "base": "SKY",
+   "denom": "BASE_ASSET",
+   "ticker": "SKYUSDT",
+   "has_ls": true,
+   "oi_usd": 4170026.8294,
+   "mexc": null,
+   "spot": "SKYUSD.A"
+  },
+  {
+   "symbol": "SNXXUSDT.6",
+   "base": "SNXX",
+   "denom": "BASE_ASSET",
+   "ticker": "SNXXUSDT",
+   "has_ls": true,
+   "oi_usd": 4133359.0031999997,
+   "mexc": null,
+   "spot": "SNXXUSD.P"
+  },
+  {
+   "symbol": "ZEREBROUSDT.6",
+   "base": "ZEREBRO",
+   "denom": "BASE_ASSET",
+   "ticker": "ZEREBROUSDT",
+   "has_ls": true,
+   "oi_usd": 4002296.77606,
+   "mexc": null,
+   "spot": "sZEREBROUSDT.6"
+  },
+  {
+   "symbol": "VIRTUALUSDT.6",
+   "base": "VIRTUAL",
+   "denom": "BASE_ASSET",
+   "ticker": "VIRTUALUSDT",
+   "has_ls": true,
+   "oi_usd": 3917414.9004,
+   "mexc": null,
+   "spot": "VIRTUALUSD.A"
+  },
+  {
+   "symbol": "POWERUSDT.6",
+   "base": "POWER",
+   "denom": "BASE_ASSET",
+   "ticker": "POWERUSDT",
+   "has_ls": true,
+   "oi_usd": 3834772.1835,
+   "mexc": null,
+   "spot": null
+  },
+  {
+   "symbol": "MMTUSDT.6",
+   "base": "MMT",
+   "denom": "BASE_ASSET",
+   "ticker": "MMTUSDT",
+   "has_ls": true,
+   "oi_usd": 3785281.028,
+   "mexc": null,
+   "spot": "MMTUSD.A"
+  },
+  {
+   "symbol": "EDGEUSDT.6",
+   "base": "EDGEX",
+   "denom": "BASE_ASSET",
+   "ticker": "EDGEUSDT",
+   "has_ls": true,
+   "oi_usd": 3775985.0016,
+   "mexc": null,
+   "spot": "sEDGEXUSDT.6"
+  },
+  {
+   "symbol": "EVAAUSDT.6",
+   "base": "EVAA",
+   "denom": "BASE_ASSET",
+   "ticker": "EVAAUSDT",
+   "has_ls": true,
+   "oi_usd": 3694051.3436799995,
+   "mexc": null,
+   "spot": "EVAAUSD.K"
+  },
+  {
+   "symbol": "BEAMUSDT.6",
+   "base": "BEAM",
+   "denom": "BASE_ASSET",
+   "ticker": "BEAMUSDT",
+   "has_ls": true,
+   "oi_usd": 3656619.67342,
+   "mexc": null,
+   "spot": "BEAMUSD.A"
+  },
+  {
+   "symbol": "OUSDT.6",
+   "base": "O",
+   "denom": "BASE_ASSET",
+   "ticker": "OUSDT",
+   "has_ls": true,
+   "oi_usd": 3655576.8044,
+   "mexc": null,
+   "spot": "OUSD.C"
+  },
+  {
+   "symbol": "EIGENUSDT.6",
+   "base": "EIGEN",
+   "denom": "BASE_ASSET",
+   "ticker": "EIGENUSDT",
+   "has_ls": true,
+   "oi_usd": 3598942.1368,
+   "mexc": null,
+   "spot": "EIGENUSD.A"
+  },
+  {
+   "symbol": "BLESSUSDT.6",
+   "base": "BLESS",
+   "denom": "BASE_ASSET",
+   "ticker": "BLESSUSDT",
+   "has_ls": true,
+   "oi_usd": 3584196.7232000004,
+   "mexc": null,
+   "spot": "BLESSUSD.K"
+  },
+  {
+   "symbol": "CASHCATUSDT.6",
+   "base": "CASHCAT",
+   "denom": "BASE_ASSET",
+   "ticker": "CASHCATUSDT",
+   "has_ls": true,
+   "oi_usd": 3569402.1708,
+   "mexc": null,
+   "spot": "CASHCATUSD.P"
+  },
+  {
+   "symbol": "EGLDUSDT.6",
+   "base": "EGLD",
+   "denom": "BASE_ASSET",
+   "ticker": "EGLDUSDT",
+   "has_ls": true,
+   "oi_usd": 3555179.5971199996,
+   "mexc": null,
+   "spot": "EGLDUSD.A"
+  },
+  {
+   "symbol": "STXUSDT.6",
+   "base": "STX",
+   "denom": "BASE_ASSET",
+   "ticker": "STXUSDT",
+   "has_ls": true,
+   "oi_usd": 3512463.15216,
+   "mexc": null,
+   "spot": "STXUSD.A"
+  },
+  {
+   "symbol": "ETHBTCUSDT.6",
+   "base": "ETHBTC",
+   "denom": "BASE_ASSET",
+   "ticker": "ETHBTCUSDT",
+   "has_ls": true,
+   "oi_usd": 3420527.5503999996,
+   "mexc": null,
+   "spot": null
+  },
+  {
+   "symbol": "MEGAUSDT.6",
+   "base": "MEGA",
+   "denom": "BASE_ASSET",
+   "ticker": "MEGAUSDT",
+   "has_ls": true,
+   "oi_usd": 3405497.19858,
+   "mexc": null,
+   "spot": "MEGAUSD.A"
   },
   {
    "symbol": "TRBUSDT.6",
@@ -2083,9 +2073,29 @@
    "denom": "BASE_ASSET",
    "ticker": "TRBUSDT",
    "has_ls": true,
-   "oi_usd": 3482008.0416,
+   "oi_usd": 3400869.9960000003,
    "mexc": null,
    "spot": "TRBUSD.A"
+  },
+  {
+   "symbol": "EDENUSDT.6",
+   "base": "EDEN",
+   "denom": "BASE_ASSET",
+   "ticker": "EDENUSDT",
+   "has_ls": true,
+   "oi_usd": 3389105.2518,
+   "mexc": null,
+   "spot": "EDENUSD.A"
+  },
+  {
+   "symbol": "AKEUSDT.6",
+   "base": "AKE",
+   "denom": "BASE_ASSET",
+   "ticker": "AKEUSDT",
+   "has_ls": true,
+   "oi_usd": 3312649.5454,
+   "mexc": null,
+   "spot": "AKEUSD.K"
   },
   {
    "symbol": "NOTUSDT.6",
@@ -2093,7 +2103,7 @@
    "denom": "BASE_ASSET",
    "ticker": "NOTUSDT",
    "has_ls": true,
-   "oi_usd": 3458514.0264560003,
+   "oi_usd": 3266703.1704800003,
    "mexc": null,
    "spot": "NOTUSD.A"
   },
@@ -2103,59 +2113,19 @@
    "denom": "BASE_ASSET",
    "ticker": "TAUSDT",
    "has_ls": true,
-   "oi_usd": 3357297.45928,
+   "oi_usd": 3259404.2537999996,
    "mexc": null,
    "spot": "sTAUSDT.6"
   },
   {
-   "symbol": "MEGAUSDT.6",
-   "base": "MEGA",
+   "symbol": "RIVERUSDT.6",
+   "base": "RIVER",
    "denom": "BASE_ASSET",
-   "ticker": "MEGAUSDT",
+   "ticker": "RIVERUSDT",
    "has_ls": true,
-   "oi_usd": 3319030.9224,
+   "oi_usd": 3250424.05912,
    "mexc": null,
-   "spot": "MEGAUSD.A"
-  },
-  {
-   "symbol": "DASHUSDT.6",
-   "base": "DASH",
-   "denom": "BASE_ASSET",
-   "ticker": "DASHUSDT",
-   "has_ls": true,
-   "oi_usd": 3297021.5871999995,
-   "mexc": null,
-   "spot": "DASHUSD.A"
-  },
-  {
-   "symbol": "JELLYJELLYUSDT.6",
-   "base": "JELLYJELLY",
-   "denom": "BASE_ASSET",
-   "ticker": "JELLYJELLYUSDT",
-   "has_ls": true,
-   "oi_usd": 3293227.5390000003,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "SQQQUSDT.6",
-   "base": "SQQQ",
-   "denom": "BASE_ASSET",
-   "ticker": "SQQQUSDT",
-   "has_ls": true,
-   "oi_usd": 3289599.6879999996,
-   "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "RENDERUSDT.6",
-   "base": "RENDER",
-   "denom": "BASE_ASSET",
-   "ticker": "RENDERUSDT",
-   "has_ls": true,
-   "oi_usd": 3224068.3047,
-   "mexc": null,
-   "spot": "RENDERUSD.A"
+   "spot": "RIVERUSD.K"
   },
   {
    "symbol": "KASUSDT.6",
@@ -2163,59 +2133,29 @@
    "denom": "BASE_ASSET",
    "ticker": "KASUSDT",
    "has_ls": true,
-   "oi_usd": 3176317.5486,
+   "oi_usd": 3145333.9176,
    "mexc": null,
    "spot": "sKASUSDT.6"
   },
   {
-   "symbol": "NIGHTUSDT.6",
-   "base": "NIGHT",
+   "symbol": "DASHUSDT.6",
+   "base": "DASH",
    "denom": "BASE_ASSET",
-   "ticker": "NIGHTUSDT",
+   "ticker": "DASHUSDT",
    "has_ls": true,
-   "oi_usd": 3143929.68,
+   "oi_usd": 3073827.2632000004,
    "mexc": null,
-   "spot": "NIGHTUSD.A"
+   "spot": "DASHUSD.A"
   },
   {
-   "symbol": "SHIB1000USDT.6",
-   "base": "1000SHIB",
+   "symbol": "RENDERUSDT.6",
+   "base": "RENDER",
    "denom": "BASE_ASSET",
-   "ticker": "SHIB1000USDT",
+   "ticker": "RENDERUSDT",
    "has_ls": true,
-   "oi_usd": 3085921.6196399997,
+   "oi_usd": 3044228.432,
    "mexc": null,
-   "spot": null
-  },
-  {
-   "symbol": "ZKUSDT.6",
-   "base": "ZK",
-   "denom": "BASE_ASSET",
-   "ticker": "ZKUSDT",
-   "has_ls": true,
-   "oi_usd": 3078614.537694,
-   "mexc": null,
-   "spot": "ZKUSD.A"
-  },
-  {
-   "symbol": "EDGEUSDT.6",
-   "base": "EDGEX",
-   "denom": "BASE_ASSET",
-   "ticker": "EDGEUSDT",
-   "has_ls": true,
-   "oi_usd": 3063618.8132,
-   "mexc": null,
-   "spot": "sEDGEXUSDT.6"
-  },
-  {
-   "symbol": "AKEUSDT.6",
-   "base": "AKE",
-   "denom": "BASE_ASSET",
-   "ticker": "AKEUSDT",
-   "has_ls": true,
-   "oi_usd": 3020454.2406,
-   "mexc": null,
-   "spot": "AKEUSD.K"
+   "spot": "RENDERUSD.A"
   }
  ]
 }
