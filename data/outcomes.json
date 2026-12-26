@@ -1,5 +1,19 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "JUPUSDT.6",
+   "ticker": "JUPUSDT",
+   "tier": "IMMINENT",
+   "score": 58.2,
+   "lean": "No clear lean",
+   "added": "2026-12-26T02:52:00+00:00",
+   "t0": "2026-12-26T02:00:00+00:00",
+   "p0": 0.2015,
+   "typ4": 0.02362211310617552,
+   "p90_12": 0.08215737363210013,
+   "done": {}
+  }
+ ],
  "finished": [
   {
    "symbol": "ASTERUSDT.6",
