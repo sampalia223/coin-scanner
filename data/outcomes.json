@@ -1,5 +1,19 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "AEROUSDT.6",
+   "ticker": "AEROUSDT",
+   "tier": "IMMINENT",
+   "score": 66.8,
+   "lean": "No clear lean",
+   "added": "2026-12-27T14:24:00+00:00",
+   "t0": "2026-12-27T14:00:00+00:00",
+   "p0": 0.4133,
+   "typ4": 0.02470071751363843,
+   "p90_12": 0.08085566328260313,
+   "done": {}
+  }
+ ],
  "finished": [
   {
    "symbol": "BCHUSDT.6",
